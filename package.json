@@ -1,0 +1,58 @@
+{
+  "name": "edpt-trainer",
+  "version": "1.0.0",
+  "description": "EDPT Trainer - Prepare for the Air Force Electronic Data Processing Test",
+  "main": "main.js",
+  "author": "mendicant_bias",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "package": "electron-packager . \"EDPT Trainer\" --platform=win32 --arch=x64 --out=dist --overwrite --asar",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "electron-packager": "^17.1.2"
+  },
+  "build": {
+    "appId": "com.edpt.trainer",
+    "productName": "EDPT Trainer",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "app/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "sign": false,
+      "signDlls": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "EDPT Trainer"
+    },
+    "portable": {
+      "artifactName": "EDPT-Trainer-Portable.exe"
+    }
+  }
+}

@@ -1,0 +1,3731 @@
+[
+  {
+    "id": "seq_001",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      3,
+      6,
+      7,
+      14,
+      15,
+      "_"
+    ],
+    "choices": [
+      "28",
+      "29",
+      "30",
+      "31",
+      "32"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +1, x2, +1, x2... After 15: 15 x 2 = 30"
+  },
+  {
+    "id": "seq_002",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      3,
+      2,
+      6,
+      5,
+      15,
+      "_"
+    ],
+    "choices": [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x3, -1, x3, -1... After 15: 15 - 1 = 14"
+  },
+  {
+    "id": "seq_003",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      7,
+      14,
+      16,
+      32,
+      34,
+      "_"
+    ],
+    "choices": [
+      "66",
+      "67",
+      "68",
+      "69",
+      "70"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +2, x2, +2, x2... After 34: 34 x 2 = 68"
+  },
+  {
+    "id": "seq_004",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      6,
+      4,
+      8,
+      6,
+      12,
+      "_"
+    ],
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x2, -2, x2, -2... After 12: 12 - 2 = 10"
+  },
+  {
+    "id": "seq_005",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      6,
+      7,
+      21,
+      22,
+      "_"
+    ],
+    "choices": [
+      "64",
+      "65",
+      "66",
+      "67",
+      "68"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +1, x3, +1, x3... After 22: 22 x 3 = 66"
+  },
+  {
+    "id": "seq_006",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      6,
+      18,
+      54,
+      162,
+      486,
+      "_"
+    ],
+    "choices": [
+      "1456",
+      "1457",
+      "1458",
+      "1459",
+      "1460"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "geometric_multiplication",
+    "explanation": "Pattern: x3 each time. After 486: 486 x 3 = 1458"
+  },
+  {
+    "id": "seq_007",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      10,
+      12,
+      6,
+      8,
+      4,
+      6,
+      "_"
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +2, /2, +2, /2... After 6: 6 / 2 = 3"
+  },
+  {
+    "id": "seq_008",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      5,
+      10,
+      13,
+      26,
+      29,
+      "_"
+    ],
+    "choices": [
+      "56",
+      "57",
+      "58",
+      "59",
+      "60"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +3, x2, +3, x2... After 29: 29 x 2 = 58"
+  },
+  {
+    "id": "seq_009",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      5,
+      9,
+      17,
+      33,
+      65,
+      "_"
+    ],
+    "choices": [
+      "127",
+      "128",
+      "129",
+      "130",
+      "131"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "increasing_difference",
+    "explanation": "Pattern: +2, +4, +8, +16, +32, +64 (differences double each time). After 65: 65 + 64 = 129"
+  },
+  {
+    "id": "seq_010",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      4,
+      2,
+      8,
+      4,
+      16,
+      "_"
+    ],
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x4, /2, x4, /2... After 16: 16 / 2 = 8"
+  },
+  {
+    "id": "seq_011",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      9,
+      7,
+      21,
+      19,
+      57,
+      "_"
+    ],
+    "choices": [
+      "53",
+      "54",
+      "55",
+      "56",
+      "57"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x3, -2, x3, -2... After 57: 57 - 2 = 55"
+  },
+  {
+    "id": "seq_012",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      6,
+      3,
+      9,
+      6,
+      18,
+      15,
+      "_"
+    ],
+    "choices": [
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: -3, x3, -3, x3... After 15: 15 x 3 = 45"
+  },
+  {
+    "id": "seq_013",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      7,
+      10,
+      20,
+      23,
+      46,
+      49,
+      "_"
+    ],
+    "choices": [
+      "96",
+      "97",
+      "98",
+      "99",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +3, x2, +3, x2... After 49: 49 x 2 = 98"
+  },
+  {
+    "id": "seq_014",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      5,
+      3,
+      15,
+      13,
+      65,
+      "_"
+    ],
+    "choices": [
+      "61",
+      "62",
+      "63",
+      "64",
+      "65"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x5, -2, x5, -2... After 65: 65 - 2 = 63"
+  },
+  {
+    "id": "seq_015",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      6,
+      4,
+      12,
+      10,
+      30,
+      "_"
+    ],
+    "choices": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x3, -2, x3, -2... After 30: 30 - 2 = 28"
+  },
+  {
+    "id": "seq_016",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      4,
+      8,
+      5,
+      10,
+      7,
+      14
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x2, -3, x2, -3... The sequence is _, 4, 8, 5, 10, 7, 14. From 4: 4x2=8, 8-3=5, 5x2=10, 10-3=7, 7x2=14. Working backwards: _x2=4, so _ = 2."
+  },
+  {
+    "id": "seq_017",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      8,
+      4,
+      12,
+      6,
+      18,
+      9,
+      "_"
+    ],
+    "choices": [
+      "25",
+      "26",
+      "27",
+      "28",
+      "29"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: /2, x3, /2, x3... After 9: 9 x 3 = 27"
+  },
+  {
+    "id": "seq_018",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      10,
+      8,
+      16,
+      14,
+      28,
+      "_"
+    ],
+    "choices": [
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x2, -2, x2, -2... After 28: 28 - 2 = 26"
+  },
+  {
+    "id": "seq_019",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      3,
+      9,
+      11,
+      33,
+      35,
+      "_"
+    ],
+    "choices": [
+      "103",
+      "104",
+      "105",
+      "106",
+      "107"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +2, x3, +2, x3... After 35: 35 x 3 = 105"
+  },
+  {
+    "id": "seq_020",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      3,
+      6,
+      "_",
+      8,
+      16,
+      14,
+      28
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x2, -2, x2, -2, x2... 3x2=6, 6-2=4, 4x2=8, 8x2=16, 16-2=14, 14x2=28. The missing number is 4."
+  },
+  {
+    "id": "seq_021",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      12,
+      5,
+      20,
+      7,
+      28,
+      "_"
+    ],
+    "choices": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Two interleaved patterns: odd positions +2 (3, 5, 7, 9) and even positions are 4x the preceding odd (12, 20, 28). Next is 7+2 = 9."
+  },
+  {
+    "id": "seq_022",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      8,
+      5,
+      20,
+      17,
+      68,
+      "_"
+    ],
+    "choices": [
+      "63",
+      "64",
+      "65",
+      "66",
+      "67"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x4, -3, x4, -3... After 68: 68 - 3 = 65"
+  },
+  {
+    "id": "seq_023",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      50,
+      25,
+      30,
+      15,
+      20,
+      10,
+      "_"
+    ],
+    "choices": [
+      "13",
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: /2, +5, /2, +5... After 10: 10 + 5 = 15"
+  },
+  {
+    "id": "seq_024",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      8,
+      9,
+      36,
+      37,
+      "_"
+    ],
+    "choices": [
+      "146",
+      "147",
+      "148",
+      "149",
+      "150"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: +1, x4, +1, x4... After 37: 37 x 4 = 148"
+  },
+  {
+    "id": "seq_025",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      4,
+      2,
+      8,
+      3,
+      12,
+      "_"
+    ],
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "alternating_operations",
+    "explanation": "Odd positions: 1, 2, 3, 4 (count up by 1). Even positions: 4, 8, 12, 16 (count up by 4). Next odd position: 4."
+  },
+  {
+    "id": "seq_026",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      729,
+      243,
+      81,
+      27,
+      9,
+      "_"
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Each term is divided by 3: 729/3=243, 243/3=81, 81/3=27, 27/3=9, 9/3=3."
+  },
+  {
+    "id": "seq_027",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      4,
+      9,
+      16,
+      25,
+      36,
+      "_"
+    ],
+    "choices": [
+      "47",
+      "48",
+      "49",
+      "50",
+      "51"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: perfect squares (1, 4, 9, 16, 25, 36...). Next: 7^2 = 49"
+  },
+  {
+    "id": "seq_028",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      7200,
+      3600,
+      1200,
+      300,
+      60,
+      "_"
+    ],
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /3, /4, /5... After 60: 60 / 6 = 10"
+  },
+  {
+    "id": "seq_029",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3600,
+      1800,
+      600,
+      150,
+      30,
+      "_"
+    ],
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /3, /4, /5... After 30: 30 / 6 = 5"
+  },
+  {
+    "id": "seq_030",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      6561,
+      2187,
+      "_",
+      243,
+      81,
+      27
+    ],
+    "choices": [
+      "627",
+      "679",
+      "729",
+      "749",
+      "789"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /3 each time. 2187 / 3 = 729"
+  },
+  {
+    "id": "seq_031",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3125,
+      625,
+      125,
+      25,
+      5,
+      "_"
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Each term is divided by 5: 3125/5=625, 625/5=125, 125/5=25, 25/5=5, 5/5=1."
+  },
+  {
+    "id": "seq_032",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4096,
+      1024,
+      256,
+      64,
+      16,
+      "_"
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /4, /4, /4, /4... After 16: 16 / 4 = 4"
+  },
+  {
+    "id": "seq_033",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5040,
+      2520,
+      840,
+      210,
+      42,
+      "_"
+    ],
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /3, /4, /5... After 42: 42 / 6 = 7"
+  },
+  {
+    "id": "seq_034",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      100000,
+      10000,
+      "_",
+      100,
+      10,
+      1
+    ],
+    "choices": [
+      "800",
+      "900",
+      "1000",
+      "1100",
+      "1200"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /10 each time. 10000 / 10 = 1000"
+  },
+  {
+    "id": "seq_035",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      30240,
+      15120,
+      5040,
+      1260,
+      252,
+      "_"
+    ],
+    "choices": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /3, /4, /5... After 252: 252 / 6 = 42"
+  },
+  {
+    "id": "seq_036",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4096,
+      1024,
+      256,
+      64,
+      16,
+      "_"
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Each term is divided by 4: 4096/4=1024, 1024/4=256, 256/4=64, 64/4=16, 16/4=4."
+  },
+  {
+    "id": "seq_037",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      1024,
+      512,
+      "_",
+      128,
+      64,
+      32
+    ],
+    "choices": [
+      "192",
+      "224",
+      "256",
+      "288",
+      "320"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /2, /2, /2... 512 / 2 = 256"
+  },
+  {
+    "id": "seq_038",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      3125,
+      625,
+      125,
+      25,
+      5
+    ],
+    "choices": [
+      "12625",
+      "13625",
+      "14625",
+      "15625",
+      "16625"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /5 each time. Working backwards: 3125 x 5 = 15625"
+  },
+  {
+    "id": "seq_039",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      40320,
+      20160,
+      6720,
+      1680,
+      336,
+      "_"
+    ],
+    "choices": [
+      "48",
+      "52",
+      "56",
+      "60",
+      "64"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /3, /4, /5... After 336: 336 / 6 = 56"
+  },
+  {
+    "id": "seq_040",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      2187,
+      729,
+      "_",
+      81,
+      27,
+      9
+    ],
+    "choices": [
+      "216",
+      "225",
+      "234",
+      "243",
+      "252"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /3, /3, /3, /3... 729 / 3 = 243"
+  },
+  {
+    "id": "seq_041",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4320,
+      2160,
+      720,
+      180,
+      36,
+      "_"
+    ],
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /2, /3, /4, /5... After 36: 36 / 6 = 6"
+  },
+  {
+    "id": "seq_042",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      262144,
+      65536,
+      16384,
+      4096,
+      1024,
+      "_"
+    ],
+    "choices": [
+      "128",
+      "192",
+      "256",
+      "320",
+      "384"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /4, /4, /4, /4... After 1024: 1024 / 4 = 256"
+  },
+  {
+    "id": "seq_043",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      7776,
+      1296,
+      216,
+      36,
+      6,
+      "_"
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Each term is divided by 6: 7776/6=1296, 1296/6=216, 216/6=36, 36/6=6, 6/6=1."
+  },
+  {
+    "id": "seq_044",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      50000,
+      10000,
+      2000,
+      400,
+      80,
+      "_"
+    ],
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /5, /5, /5, /5... After 80: 80 / 5 = 16"
+  },
+  {
+    "id": "seq_045",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      46656,
+      7776,
+      1296,
+      216,
+      36,
+      "_"
+    ],
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: /6, /6, /6, /6... After 36: 36 / 6 = 6"
+  },
+  {
+    "id": "seq_046",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      5,
+      4,
+      10,
+      8,
+      20,
+      "_"
+    ],
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 2, 4, 8, 16 (x2). Even positions: 5, 10, 20 (x2). Next odd position: 8 x 2 = 16"
+  },
+  {
+    "id": "seq_047",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      100,
+      3,
+      95,
+      5,
+      90,
+      "_"
+    ],
+    "choices": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 1, 3, 5, 7 (+2). Even positions: 100, 95, 90 (-5). Next odd position: 5 + 2 = 7"
+  },
+  {
+    "id": "seq_048",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      1,
+      6,
+      2,
+      12,
+      4,
+      24
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: ?, 6, 12, 24 (x2). Even positions: 1, 2, 4 (x2). Working backwards: 6 / 2 = 3"
+  },
+  {
+    "id": "seq_049",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      10,
+      1,
+      8,
+      4,
+      6,
+      9,
+      "_"
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 10, 8, 6, 4 (-2). Even positions: 1, 4, 9 (perfect squares: 1^2, 2^2, 3^2). Next odd position: 6 - 2 = 4"
+  },
+  {
+    "id": "seq_050",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      2,
+      10,
+      6,
+      20,
+      18,
+      "_"
+    ],
+    "choices": [
+      "36",
+      "38",
+      "40",
+      "42",
+      "44"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 5, 10, 20, 40 (x2). Even positions: 2, 6, 18 (x3). Next odd position: 20 x 2 = 40"
+  },
+  {
+    "id": "seq_051",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      50,
+      4,
+      45,
+      9,
+      40,
+      "_"
+    ],
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 1, 4, 9, 16 (perfect squares: 1^2, 2^2, 3^2, 4^2). Even positions: 50, 45, 40 (-5). Next odd position: 4^2 = 16"
+  },
+  {
+    "id": "seq_052",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      3,
+      4,
+      9,
+      8,
+      27,
+      "_"
+    ],
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 2, 4, 8, 16 (x2). Even positions: 3, 9, 27 (x3). Next odd position: 8 x 2 = 16"
+  },
+  {
+    "id": "seq_053",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      100,
+      1,
+      "_",
+      2,
+      80,
+      3,
+      70
+    ],
+    "choices": [
+      "85",
+      "88",
+      "90",
+      "92",
+      "95"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 100, ?, 80, 70 (-10 each). Even positions: 1, 2, 3 (+1). Missing odd position: 100 - 10 = 90"
+  },
+  {
+    "id": "seq_054",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      1,
+      10,
+      2,
+      "_",
+      3,
+      30,
+      4
+    ],
+    "choices": [
+      "15",
+      "18",
+      "20",
+      "22",
+      "25"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 1, 2, 3, 4 (+1). Even positions: 10, ?, 30 (x1: 10, 20, 30 â€” each +10). Missing = 20"
+  },
+  {
+    "id": "seq_055",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      7,
+      2,
+      14,
+      8,
+      28,
+      32,
+      "_"
+    ],
+    "choices": [
+      "54",
+      "55",
+      "56",
+      "57",
+      "58"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 7, 14, 28, 56 (x2). Even positions: 2, 8, 32 (x4). Next odd position: 28 x 2 = 56"
+  },
+  {
+    "id": "seq_056",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1000,
+      8,
+      500,
+      27,
+      250,
+      "_"
+    ],
+    "choices": [
+      "62",
+      "63",
+      "64",
+      "65",
+      "66"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 1, 8, 27, 64 (perfect cubes: 1^3, 2^3, 3^3, 4^3). Even positions: 1000, 500, 250 (/2). Next odd position: 4^3 = 64"
+  },
+  {
+    "id": "seq_057",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      7,
+      9,
+      11,
+      27,
+      15,
+      "_"
+    ],
+    "choices": [
+      "79",
+      "80",
+      "81",
+      "82",
+      "83"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 3, 9, 27, 81 (x3). Even positions: 7, 11, 15 (+4). Next odd position: 27 x 3 = 81"
+  },
+  {
+    "id": "seq_058",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      100,
+      6,
+      80,
+      18,
+      60,
+      "_"
+    ],
+    "choices": [
+      "50",
+      "52",
+      "54",
+      "56",
+      "58"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 2, 6, 18, 54 (x3). Even positions: 100, 80, 60 (-20). Next odd position: 18 x 3 = 54"
+  },
+  {
+    "id": "seq_059",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      5,
+      6,
+      10,
+      12,
+      15,
+      24
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: ?, 6, 12, 24 (x2). Even positions: 5, 10, 15 (+5). For odd positions: 6/2 = 3. Missing = 3"
+  },
+  {
+    "id": "seq_060",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4,
+      1,
+      16,
+      1,
+      64,
+      1,
+      "_"
+    ],
+    "choices": [
+      "254",
+      "255",
+      "256",
+      "257",
+      "258"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 4, 16, 64, 256 (x4). Even positions: 1, 1, 1 (constant). Next odd position: 64 x 4 = 256"
+  },
+  {
+    "id": "seq_061",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      3,
+      15,
+      12,
+      45,
+      48,
+      "_"
+    ],
+    "choices": [
+      "133",
+      "134",
+      "135",
+      "136",
+      "137"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 5, 15, 45, 135 (x3). Even positions: 3, 12, 48 (x4). Next odd position: 45 x 3 = 135"
+  },
+  {
+    "id": "seq_062",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      10,
+      2,
+      "_",
+      4,
+      30,
+      6,
+      40
+    ],
+    "choices": [
+      "15",
+      "18",
+      "20",
+      "22",
+      "25"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 10, ?, 30, 40 (+10). Even positions: 2, 4, 6 (+2). Missing odd position: 10 + 10 = 20"
+  },
+  {
+    "id": "seq_063",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      1,
+      4,
+      1,
+      8,
+      "_"
+    ],
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 1, 1, 1, 1 (constant). Even positions: 2, 4, 8 (x2). Next odd position: 1"
+  },
+  {
+    "id": "seq_064",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      6,
+      100,
+      12,
+      90,
+      24,
+      80,
+      "_"
+    ],
+    "choices": [
+      "46",
+      "47",
+      "48",
+      "49",
+      "50"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 6, 12, 24, 48 (x2). Even positions: 100, 90, 80 (-10). Next odd position: 24 x 2 = 48"
+  },
+  {
+    "id": "seq_065",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      10,
+      1,
+      20,
+      3,
+      40,
+      9,
+      "_"
+    ],
+    "choices": [
+      "76",
+      "78",
+      "80",
+      "82",
+      "84"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "interleaved",
+    "explanation": "Odd positions: 10, 20, 40, 80 (x2). Even positions: 1, 3, 9 (x3). Next odd position: 40 x 2 = 80"
+  },
+  {
+    "id": "seq_066",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      720,
+      120,
+      24,
+      6,
+      2,
+      "_"
+    ],
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "division_chains",
+    "explanation": "Pattern: divide by 6, 5, 4, 3 (decreasing divisors). After 2: 2 / 2 = 1"
+  },
+  {
+    "id": "seq_067",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      5,
+      8,
+      13,
+      21,
+      34
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Pattern: Fibonacci-like, each number is the sum of the two before it. Working backwards: 8 - 5 = 3"
+  },
+  {
+    "id": "seq_068",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      6,
+      24,
+      120,
+      720,
+      "_"
+    ],
+    "choices": [
+      "4800",
+      "5040",
+      "5200",
+      "5400",
+      "5760"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: factorials (1!, 2!, 3!, 4!, 5!, 6!). Next: 7! = 5040"
+  },
+  {
+    "id": "seq_069",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      7,
+      4,
+      8,
+      5,
+      9,
+      "_"
+    ],
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: two interleaved sequences (+4, -3 alternating). 3,4,5,6 and 7,8,9. After 9: next in first sequence is 6"
+  },
+  {
+    "id": "seq_070",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      800,
+      400,
+      200,
+      "_",
+      50,
+      25
+    ],
+    "choices": [
+      "80",
+      "90",
+      "100",
+      "110",
+      "120"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "decimal_fraction",
+    "explanation": "Pattern: x0.5 each time. 200 x 0.5 = 100"
+  },
+  {
+    "id": "seq_071",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      8,
+      27,
+      64,
+      125,
+      "_"
+    ],
+    "choices": [
+      "214",
+      "215",
+      "216",
+      "217",
+      "218"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: perfect cubes (1^3, 2^3, 3^3, 4^3, 5^3). Next: 6^3 = 216"
+  },
+  {
+    "id": "seq_072",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      3,
+      5,
+      8,
+      13,
+      21,
+      "_"
+    ],
+    "choices": [
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Pattern: each number is the sum of the two before it (Fibonacci-like starting from 2,3). After 21: 13 + 21 = 34"
+  },
+  {
+    "id": "seq_073",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      11,
+      23,
+      47,
+      95,
+      "_"
+    ],
+    "choices": [
+      "189",
+      "190",
+      "191",
+      "192",
+      "193"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2 + 1 each time. After 95: 95 x 2 + 1 = 191"
+  },
+  {
+    "id": "seq_074",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      3,
+      5,
+      9,
+      17,
+      33,
+      "_"
+    ],
+    "choices": [
+      "63",
+      "64",
+      "65",
+      "66",
+      "67"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "increasing_difference",
+    "explanation": "Pattern: +1, +2, +4, +8, +16, +32 (differences double). After 33: 33 + 32 = 65"
+  },
+  {
+    "id": "seq_075",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4,
+      7,
+      13,
+      25,
+      49,
+      97,
+      "_"
+    ],
+    "choices": [
+      "191",
+      "192",
+      "193",
+      "194",
+      "195"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2 - 1 each time. After 97: 97 x 2 - 1 = 193"
+  },
+  {
+    "id": "seq_076",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      "_"
+    ],
+    "choices": [
+      "125",
+      "126",
+      "127",
+      "128",
+      "129"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2 + 1 each time (also 2^n - 1). After 63: 63 x 2 + 1 = 127"
+  },
+  {
+    "id": "seq_077",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      10,
+      12,
+      60,
+      62,
+      310,
+      "_"
+    ],
+    "choices": [
+      "310",
+      "311",
+      "312",
+      "313",
+      "314"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "alternating_operations",
+    "explanation": "Pattern: x5, +2, x5, +2... After 310: 310 + 2 = 312"
+  },
+  {
+    "id": "seq_078",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      640,
+      320,
+      160,
+      "_",
+      40,
+      20
+    ],
+    "choices": [
+      "60",
+      "70",
+      "80",
+      "90",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "decimal_fraction",
+    "explanation": "Pattern: x0.5 each time. 160 x 0.5 = 80"
+  },
+  {
+    "id": "seq_079",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      "_"
+    ],
+    "choices": [
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Pattern: Fibonacci sequence, each number is the sum of the two before it. After 13: 8 + 13 = 21"
+  },
+  {
+    "id": "seq_080",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      6,
+      11,
+      18,
+      27,
+      38,
+      "_"
+    ],
+    "choices": [
+      "49",
+      "50",
+      "51",
+      "52",
+      "53"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "increasing_difference",
+    "explanation": "Pattern: +3, +5, +7, +9, +11, +13 (differences increase by 2). After 38: 38 + 13 = 51"
+  },
+  {
+    "id": "seq_081",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      6,
+      12,
+      20,
+      30,
+      42,
+      "_"
+    ],
+    "choices": [
+      "54",
+      "55",
+      "56",
+      "57",
+      "58"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "increasing_difference",
+    "explanation": "Pattern: +4, +6, +8, +10, +12, +14 (differences increase by 2). Also n*(n+1): 1*2, 2*3, 3*4... After 42: 42 + 14 = 56"
+  },
+  {
+    "id": "seq_082",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      3,
+      12,
+      "_",
+      192,
+      768,
+      3072
+    ],
+    "choices": [
+      "46",
+      "47",
+      "48",
+      "49",
+      "50"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "geometric_multiplication",
+    "explanation": "Pattern: x4 each time. 12 x 4 = 48"
+  },
+  {
+    "id": "seq_083",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      4,
+      7,
+      11,
+      16,
+      22,
+      "_"
+    ],
+    "choices": [
+      "27",
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "increasing_difference",
+    "explanation": "Pattern: +1, +2, +3, +4, +5, +6, +7 (differences increase by 1). After 22: 22 + 7 = 29"
+  },
+  {
+    "id": "seq_084",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      100,
+      81,
+      64,
+      49,
+      36,
+      25,
+      "_"
+    ],
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: perfect squares in descending order (10^2, 9^2, 8^2, 7^2, 6^2, 5^2). Next: 4^2 = 16"
+  },
+  {
+    "id": "seq_085",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      3,
+      6,
+      10,
+      15,
+      21,
+      "_"
+    ],
+    "choices": [
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "increasing_difference",
+    "explanation": "Pattern: triangular numbers (+2, +3, +4, +5, +6, +7). After 21: 21 + 7 = 28"
+  },
+  {
+    "id": "seq_086",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      3,
+      6,
+      10,
+      15,
+      21,
+      28
+    ],
+    "choices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Triangular numbers. Differences: +2, +3, +4, +5, +6, +7. Working backwards from 3: 3 - 2 = 1"
+  },
+  {
+    "id": "seq_087",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      2,
+      3,
+      5,
+      "_",
+      12,
+      17,
+      23
+    ],
+    "choices": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +2, +3, +4, +5, +6. After 5: 5 + 3 = 8"
+  },
+  {
+    "id": "seq_088",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      7,
+      11,
+      17,
+      25,
+      35,
+      "_"
+    ],
+    "choices": [
+      "45",
+      "46",
+      "47",
+      "48",
+      "49"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +2, +4, +6, +8, +10... After 35: 35 + 12 = 47"
+  },
+  {
+    "id": "seq_089",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      3,
+      4,
+      7,
+      "_",
+      19,
+      28,
+      39
+    ],
+    "choices": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +3, +5, +7, +9, +11. After 7: 7 + 5 = 12"
+  },
+  {
+    "id": "seq_090",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      10,
+      11,
+      14,
+      19,
+      26,
+      35,
+      "_"
+    ],
+    "choices": [
+      "44",
+      "45",
+      "46",
+      "47",
+      "48"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +3, +5, +7, +9... After 35: 35 + 11 = 46"
+  },
+  {
+    "id": "seq_091",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      0,
+      1,
+      4,
+      9,
+      16,
+      25,
+      "_"
+    ],
+    "choices": [
+      "34",
+      "35",
+      "36",
+      "37",
+      "38"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +3, +5, +7, +9... (perfect squares: 0^2, 1^2, 2^2, 3^2, 4^2, 5^2). After 25: 6^2 = 36"
+  },
+  {
+    "id": "seq_092",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      4,
+      5,
+      8,
+      "_",
+      20,
+      29,
+      40
+    ],
+    "choices": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +3, +5, +7, +9, +11. 8 + 5 = 13. Verify: 13 + 7 = 20, 20 + 9 = 29, 29 + 11 = 40. Missing = 13"
+  },
+  {
+    "id": "seq_093",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      5,
+      10,
+      17,
+      26,
+      "_"
+    ],
+    "choices": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +3, +5, +7, +9... After 26: 26 + 11 = 37"
+  },
+  {
+    "id": "seq_094",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      100,
+      103,
+      109,
+      118,
+      130,
+      145,
+      "_"
+    ],
+    "choices": [
+      "161",
+      "162",
+      "163",
+      "164",
+      "165"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +3, +6, +9, +12, +15... After 145: 145 + 18 = 163"
+  },
+  {
+    "id": "seq_095",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      4,
+      8,
+      14,
+      22,
+      32,
+      "_"
+    ],
+    "choices": [
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +2, +4, +6, +8, +10... After 32: 32 + 12 = 44"
+  },
+  {
+    "id": "seq_096",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      4,
+      10,
+      19,
+      31,
+      46,
+      "_"
+    ],
+    "choices": [
+      "62",
+      "63",
+      "64",
+      "65",
+      "66"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +3, +6, +9, +12, +15... After 46: 46 + 18 = 64"
+  },
+  {
+    "id": "seq_097",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      0,
+      3,
+      10,
+      21,
+      36,
+      55,
+      "_"
+    ],
+    "choices": [
+      "76",
+      "77",
+      "78",
+      "79",
+      "80"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +3, +7, +11, +15, +19... (increasing by 4). After 55: 55 + 23 = 78"
+  },
+  {
+    "id": "seq_098",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      1,
+      3,
+      6,
+      "_",
+      15,
+      21,
+      28
+    ],
+    "choices": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Triangular numbers. Differences: +2, +3, +4, +5, +6, +7. 6 + 4 = 10"
+  },
+  {
+    "id": "seq_099",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      50,
+      53,
+      59,
+      68,
+      80,
+      95,
+      "_"
+    ],
+    "choices": [
+      "111",
+      "112",
+      "113",
+      "114",
+      "115"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +3, +6, +9, +12, +15... After 95: 95 + 18 = 113"
+  },
+  {
+    "id": "seq_100",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      20,
+      21,
+      24,
+      29,
+      36,
+      45,
+      "_"
+    ],
+    "choices": [
+      "54",
+      "55",
+      "56",
+      "57",
+      "58"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "increasing_difference",
+    "explanation": "Differences: +1, +3, +5, +7, +9... After 45: 45 + 11 = 56"
+  },
+  {
+    "id": "seq_101",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      8,
+      18,
+      32,
+      50,
+      72,
+      "_"
+    ],
+    "choices": [
+      "96",
+      "97",
+      "98",
+      "99",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 2n^2 where n=1,2,3,4,5,6,7. After 72 (2x36): 2 x 49 = 98"
+  },
+  {
+    "id": "seq_102",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      1,
+      4,
+      "_",
+      16,
+      25,
+      36,
+      49
+    ],
+    "choices": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^2 where n=1,2,3,4,5,6,7. Missing: 3^2 = 9"
+  },
+  {
+    "id": "seq_103",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      12,
+      27,
+      48,
+      75,
+      108,
+      "_"
+    ],
+    "choices": [
+      "145",
+      "146",
+      "147",
+      "148",
+      "149"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 3n^2 where n=1,2,3,4,5,6,7. After 108 (3x36): 3 x 49 = 147"
+  },
+  {
+    "id": "seq_104",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      0,
+      3,
+      8,
+      15,
+      24,
+      35,
+      "_"
+    ],
+    "choices": [
+      "46",
+      "47",
+      "48",
+      "49",
+      "50"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^2 - 1 where n=1,2,3,4,5,6,7. After 35 (36-1): 49 - 1 = 48"
+  },
+  {
+    "id": "seq_105",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      5,
+      10,
+      17,
+      26,
+      37,
+      "_"
+    ],
+    "choices": [
+      "48",
+      "49",
+      "50",
+      "51",
+      "52"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^2 + 1 where n=1,2,3,4,5,6,7. After 37 (36+1): 49 + 1 = 50"
+  },
+  {
+    "id": "seq_106",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      20,
+      45,
+      80,
+      125,
+      180,
+      "_"
+    ],
+    "choices": [
+      "243",
+      "244",
+      "245",
+      "246",
+      "247"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 5n^2 where n=1,2,3,4,5,6,7. After 180 (5x36): 5 x 49 = 245"
+  },
+  {
+    "id": "seq_107",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4,
+      16,
+      36,
+      64,
+      100,
+      144,
+      "_"
+    ],
+    "choices": [
+      "194",
+      "195",
+      "196",
+      "197",
+      "198"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: (2n)^2 where n=1,2,3,4,5,6,7. After 144 (12^2): 14^2 = 196"
+  },
+  {
+    "id": "seq_108",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      1,
+      4,
+      9,
+      "_",
+      25,
+      36,
+      49
+    ],
+    "choices": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^2. Missing: 4^2 = 16"
+  },
+  {
+    "id": "seq_109",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      8,
+      27,
+      64,
+      125,
+      216,
+      "_"
+    ],
+    "choices": [
+      "341",
+      "342",
+      "343",
+      "344",
+      "345"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^3 (perfect cubes). After 216 (6^3): 7^3 = 343"
+  },
+  {
+    "id": "seq_110",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      6,
+      24,
+      54,
+      96,
+      150,
+      216,
+      "_"
+    ],
+    "choices": [
+      "292",
+      "293",
+      "294",
+      "295",
+      "296"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 6n^2 where n=1,2,3,4,5,6,7. After 216 (6x36): 6 x 49 = 294"
+  },
+  {
+    "id": "seq_111",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      8,
+      18,
+      32,
+      50,
+      72,
+      98
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 2n^2 where n=1,2,3,4,5,6,7. Missing: 2 x 1 = 2"
+  },
+  {
+    "id": "seq_112",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      10,
+      40,
+      90,
+      160,
+      250,
+      360,
+      "_"
+    ],
+    "choices": [
+      "488",
+      "489",
+      "490",
+      "491",
+      "492"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 10n^2 where n=1,2,3,4,5,6,7. After 360 (10x36): 10 x 49 = 490"
+  },
+  {
+    "id": "seq_113",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      6,
+      11,
+      18,
+      27,
+      38,
+      "_"
+    ],
+    "choices": [
+      "49",
+      "50",
+      "51",
+      "52",
+      "53"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^2 + 2 where n=1,2,3,4,5,6,7. After 38 (36+2): 49 + 2 = 51"
+  },
+  {
+    "id": "seq_114",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      7,
+      28,
+      63,
+      112,
+      175,
+      252,
+      "_"
+    ],
+    "choices": [
+      "341",
+      "342",
+      "343",
+      "344",
+      "345"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: 7n^2 where n=1,2,3,4,5,6,7. After 252 (7x36): 7 x 49 = 343"
+  },
+  {
+    "id": "seq_115",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      0,
+      7,
+      26,
+      63,
+      124,
+      215,
+      "_"
+    ],
+    "choices": [
+      "340",
+      "341",
+      "342",
+      "343",
+      "344"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "n_squared",
+    "explanation": "Pattern: n^3 - 1 where n=1,2,3,4,5,6,7. After 215 (216-1): 343 - 1 = 342"
+  },
+  {
+    "id": "seq_116",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      8,
+      "_"
+    ],
+    "choices": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Standard Fibonacci: each term is the sum of the two preceding terms. After 8: 5 + 8 = 13"
+  },
+  {
+    "id": "seq_117",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      2,
+      2,
+      4,
+      "_",
+      10,
+      16,
+      26
+    ],
+    "choices": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like starting with 2,2: each term = sum of previous two. 2 + 4 = 6"
+  },
+  {
+    "id": "seq_118",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      3,
+      4,
+      7,
+      11,
+      18,
+      "_"
+    ],
+    "choices": [
+      "27",
+      "28",
+      "29",
+      "30",
+      "31"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like starting with 1,3: each term = sum of previous two. After 18: 11 + 18 = 29"
+  },
+  {
+    "id": "seq_119",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1,
+      2,
+      4,
+      7,
+      13,
+      "_"
+    ],
+    "choices": [
+      "22",
+      "23",
+      "24",
+      "25",
+      "26"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Tribonacci: each term = sum of previous three. After 13: 4 + 7 + 13 = 24"
+  },
+  {
+    "id": "seq_120",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      5,
+      7,
+      12,
+      19,
+      31,
+      "_"
+    ],
+    "choices": [
+      "48",
+      "49",
+      "50",
+      "51",
+      "52"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like starting with 2,5: each term = sum of previous two. After 31: 19 + 31 = 50"
+  },
+  {
+    "id": "seq_121",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      3,
+      6,
+      11,
+      20,
+      "_"
+    ],
+    "choices": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Tribonacci variant: each term = sum of previous three. After 20: 6 + 11 + 20 = 37"
+  },
+  {
+    "id": "seq_122",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      3,
+      6,
+      9,
+      15,
+      24,
+      "_"
+    ],
+    "choices": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like starting with 3,3: each term = sum of previous two. After 24: 15 + 24 = 39"
+  },
+  {
+    "id": "seq_123",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1,
+      2,
+      3,
+      5,
+      8,
+      13,
+      "_"
+    ],
+    "choices": [
+      "19",
+      "20",
+      "21",
+      "22",
+      "23"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Standard Fibonacci continued. After 13: 8 + 13 = 21"
+  },
+  {
+    "id": "seq_124",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      2,
+      1,
+      3,
+      4,
+      7,
+      "_",
+      18
+    ],
+    "choices": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like: each term = sum of previous two. 4 + 7 = 11. Verify: 7 + 11 = 18. Missing = 11"
+  },
+  {
+    "id": "seq_125",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      4,
+      7,
+      12,
+      20,
+      "_"
+    ],
+    "choices": [
+      "31",
+      "32",
+      "33",
+      "34",
+      "35"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Each term = sum of previous two + 1. After 20: 12 + 20 + 1 = 33"
+  },
+  {
+    "id": "seq_126",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1,
+      1,
+      3,
+      5,
+      9,
+      "_"
+    ],
+    "choices": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Tribonacci: each term = sum of previous three. After 9: 3 + 5 + 9 = 17"
+  },
+  {
+    "id": "seq_127",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4,
+      7,
+      11,
+      18,
+      29,
+      47,
+      "_"
+    ],
+    "choices": [
+      "74",
+      "75",
+      "76",
+      "77",
+      "78"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like starting with 4,7: each term = sum of previous two. After 47: 29 + 47 = 76"
+  },
+  {
+    "id": "seq_128",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      2,
+      4,
+      8,
+      14,
+      26,
+      "_"
+    ],
+    "choices": [
+      "46",
+      "47",
+      "48",
+      "49",
+      "50"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Tribonacci starting with 2,2,4: each term = sum of previous three. After 26: 8 + 14 + 26 = 48"
+  },
+  {
+    "id": "seq_129",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      1,
+      1,
+      2,
+      "_",
+      5,
+      8,
+      13
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Standard Fibonacci. Missing: 1 + 2 = 3"
+  },
+  {
+    "id": "seq_130",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      5,
+      10,
+      15,
+      25,
+      40,
+      65,
+      "_"
+    ],
+    "choices": [
+      "103",
+      "104",
+      "105",
+      "106",
+      "107"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "fibonacci_variant",
+    "explanation": "Fibonacci-like: each term = sum of previous two. After 65: 40 + 65 = 105"
+  },
+  {
+    "id": "seq_131",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      6,
+      4,
+      12,
+      10,
+      30,
+      28,
+      "_"
+    ],
+    "choices": [
+      "82",
+      "83",
+      "84",
+      "85",
+      "86"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x3, -2, x3, -2, x3, -2, x3... After 28: 28 x 3 = 84"
+  },
+  {
+    "id": "seq_132",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      1,
+      4,
+      2,
+      9,
+      3,
+      16,
+      "_"
+    ],
+    "choices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Odd positions: 1, 4, 9, 16 (perfect squares: 1^2, 2^2, 3^2, 4^2). Even positions: 1, 2, 3, ? (+1). Next even position: 3 + 1 = 4"
+  },
+  {
+    "id": "seq_133",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      2,
+      6,
+      24,
+      120,
+      720,
+      "_"
+    ],
+    "choices": [
+      "4320",
+      "4820",
+      "5040",
+      "5520",
+      "6040"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Factorials: 1!, 2!, 3!, 4!, 5!, 6!. After 720: 7! = 5040"
+  },
+  {
+    "id": "seq_134",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      5,
+      9,
+      17,
+      33,
+      65,
+      "_"
+    ],
+    "choices": [
+      "127",
+      "128",
+      "129",
+      "130",
+      "131"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2 - 1. 3x2-1=5, 5x2-1=9, 9x2-1=17, 17x2-1=33, 33x2-1=65. After 65: 65x2-1=129"
+  },
+  {
+    "id": "seq_135",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      4,
+      13,
+      40,
+      121,
+      364,
+      "_"
+    ],
+    "choices": [
+      "1091",
+      "1092",
+      "1093",
+      "1094",
+      "1095"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x3 + 1. 1x3+1=4, 4x3+1=13, 13x3+1=40, 40x3+1=121, 121x3+1=364. After 364: 364x3+1=1093"
+  },
+  {
+    "id": "seq_136",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      5,
+      11,
+      23,
+      47,
+      95,
+      "_"
+    ],
+    "choices": [
+      "189",
+      "190",
+      "191",
+      "192",
+      "193"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2 + 1. 2x2+1=5, 5x2+1=11, 11x2+1=23, 23x2+1=47, 47x2+1=95. After 95: 95x2+1=191"
+  },
+  {
+    "id": "seq_137",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      1,
+      3,
+      7,
+      15,
+      31,
+      63,
+      "_"
+    ],
+    "choices": [
+      "125",
+      "126",
+      "127",
+      "128",
+      "129"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2 + 1. 1x2+1=3, 3x2+1=7, 7x2+1=15, 15x2+1=31, 31x2+1=63. After 63: 63x2+1=127. Also: 2^n - 1 series."
+  },
+  {
+    "id": "seq_138",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      2,
+      6,
+      "_",
+      54,
+      162,
+      486,
+      1458
+    ],
+    "choices": [
+      "14",
+      "16",
+      "18",
+      "20",
+      "22"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x3 each time. 6 x 3 = 18. Verify: 18x3=54, 54x3=162. Missing = 18"
+  },
+  {
+    "id": "seq_139",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      3,
+      5,
+      9,
+      17,
+      33,
+      "_"
+    ],
+    "choices": [
+      "63",
+      "64",
+      "65",
+      "66",
+      "67"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: x2-1, x2-1, x2-1... 2x2-1=3, 3x2-1=5, 5x2-1=9, 9x2-1=17, 17x2-1=33. After 33: 33x2-1=65"
+  },
+  {
+    "id": "seq_140",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      10,
+      12,
+      6,
+      8,
+      4,
+      6,
+      "_"
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "combined_multi_operation",
+    "explanation": "Pattern: +2, /2, +2, /2, +2, /2. After 6: 6 / 2 = 3"
+  },
+  {
+    "id": "seq_141",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      "_",
+      3,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "choices": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "prime_based",
+    "explanation": "Prime numbers in order. The first prime before 3 is 2"
+  },
+  {
+    "id": "seq_142",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      "_"
+    ],
+    "choices": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "prime_based",
+    "explanation": "Prime numbers starting from 3. After 17: the next prime is 19"
+  },
+  {
+    "id": "seq_143",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4,
+      6,
+      10,
+      14,
+      22,
+      26,
+      "_"
+    ],
+    "choices": [
+      "32",
+      "33",
+      "34",
+      "35",
+      "36"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "prime_based",
+    "explanation": "Each prime number doubled: 2x2=4, 3x2=6, 5x2=10, 7x2=14, 11x2=22, 13x2=26. Next: 17x2=34"
+  },
+  {
+    "id": "seq_144",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      4,
+      9,
+      25,
+      49,
+      121,
+      169,
+      "_"
+    ],
+    "choices": [
+      "287",
+      "288",
+      "289",
+      "290",
+      "291"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "prime_based",
+    "explanation": "Squares of primes: 2^2=4, 3^2=9, 5^2=25, 7^2=49, 11^2=121, 13^2=169. After 169: 17^2 = 289"
+  },
+  {
+    "id": "seq_145",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      6,
+      15,
+      35,
+      77,
+      143,
+      221,
+      "_"
+    ],
+    "choices": [
+      "321",
+      "322",
+      "323",
+      "324",
+      "325"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "prime_based",
+    "explanation": "Products of consecutive primes: 2x3=6, 3x5=15, 5x7=35, 7x11=77, 11x13=143, 13x17=221. After 221: 17x19 = 323"
+  },
+  {
+    "id": "seq_146",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      "_"
+    ],
+    "choices": [
+      "51",
+      "52",
+      "53",
+      "54",
+      "55"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "prime_based",
+    "explanation": "Consecutive primes starting from 29. After 47: the next prime is 53"
+  },
+  {
+    "id": "seq_147",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      3,
+      4,
+      6,
+      8,
+      12,
+      14,
+      "_"
+    ],
+    "choices": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "prime_based",
+    "explanation": "Each prime plus 1: 2+1=3, 3+1=4, 5+1=6, 7+1=8, 11+1=12, 13+1=14. After 14: 17+1=18"
+  },
+  {
+    "id": "seq_148",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      2,
+      5,
+      10,
+      17,
+      28,
+      41,
+      "_"
+    ],
+    "choices": [
+      "56",
+      "57",
+      "58",
+      "59",
+      "60"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "prime_based",
+    "explanation": "Cumulative sum of primes: 2, 2+3=5, 5+5=10, 10+7=17, 17+11=28, 28+13=41. After 41: 41+17=58"
+  },
+  {
+    "id": "seq_149",
+    "type": "sequence",
+    "question": "What number is missing from the sequence?",
+    "sequence": [
+      2,
+      3,
+      5,
+      7,
+      "_",
+      13,
+      17
+    ],
+    "choices": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "prime_based",
+    "explanation": "Prime numbers in order. The missing prime between 7 and 13 is 11"
+  },
+  {
+    "id": "seq_150",
+    "type": "sequence",
+    "question": "What comes next in the sequence?",
+    "sequence": [
+      8,
+      27,
+      125,
+      343,
+      1331,
+      2197,
+      "_"
+    ],
+    "choices": [
+      "4911",
+      "4913",
+      "4915",
+      "4917",
+      "4919"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "prime_based",
+    "explanation": "Cubes of primes: 2^3=8, 3^3=27, 5^3=125, 7^3=343, 11^3=1331, 13^3=2197. After 2197: 17^3=4913"
+  }
+]

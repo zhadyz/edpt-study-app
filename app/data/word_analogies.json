@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "word_001",
+    "type": "standard",
+    "question": "SQUARE is to CUBE as CIRCLE is to ___",
+    "choices": [
+      "Oval",
+      "Sphere",
+      "Cylinder",
+      "Cone",
+      "Disc"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "Square (2D) becomes cube (3D). Circle (2D) becomes sphere (3D). Dimensional upgrade relationship."
+  },
+  {
+    "id": "word_002",
+    "type": "standard",
+    "question": "TRIANGLE is to TETRAHEDRON as SQUARE is to ___",
+    "choices": [
+      "Rectangle",
+      "Cube",
+      "Pyramid",
+      "Prism",
+      "Rhombus"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "Triangle (2D) becomes tetrahedron (3D). Square (2D) becomes cube (3D). Each shape gains a dimension."
+  },
+  {
+    "id": "word_003",
+    "type": "standard",
+    "question": "LINE is to PLANE as POINT is to ___",
+    "choices": [
+      "Dot",
+      "Line",
+      "Circle",
+      "Vertex",
+      "Axis"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A line (1D) gains a dimension to become a plane (2D). A point (0D) gains a dimension to become a line (1D)."
+  },
+  {
+    "id": "word_004",
+    "type": "standard",
+    "question": "RECTANGLE is to RECTANGULAR PRISM as PENTAGON is to ___",
+    "choices": [
+      "Hexagon",
+      "Pentagonal Prism",
+      "Pentagonal Pyramid",
+      "Dodecahedron",
+      "Pentahedron"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "Rectangle (2D) extrudes into a rectangular prism (3D). Pentagon (2D) extrudes into a pentagonal prism (3D)."
+  },
+  {
+    "id": "word_005",
+    "type": "standard",
+    "question": "CIRCLE is to CYLINDER as TRIANGLE is to ___",
+    "choices": [
+      "Cone",
+      "Triangular Prism",
+      "Tetrahedron",
+      "Pyramid",
+      "Wedge"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A circle extruded along an axis becomes a cylinder. A triangle extruded along an axis becomes a triangular prism."
+  },
+  {
+    "id": "word_006",
+    "type": "standard",
+    "question": "CUBE is to TESSERACT as SQUARE is to ___",
+    "choices": [
+      "Rectangle",
+      "Cube",
+      "Hexahedron",
+      "Pentagon",
+      "Octahedron"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "dimensional",
+    "explanation": "A cube (3D) gains a dimension to become a tesseract (4D). A square (2D) gains a dimension to become a cube (3D)."
+  },
+  {
+    "id": "word_007",
+    "type": "standard",
+    "question": "POINT is to SPHERE as CENTER is to ___",
+    "choices": [
+      "Edge",
+      "Circumference",
+      "Radius",
+      "Diameter",
+      "Surface"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A point expanded equally in all directions in 3D creates a sphere. A center expanded equally creates a circumference in 2D."
+  },
+  {
+    "id": "word_008",
+    "type": "standard",
+    "question": "HEXAGON is to HEXAGONAL PRISM as OCTAGON is to ___",
+    "choices": [
+      "Octahedron",
+      "Octagonal Prism",
+      "Octagonal Pyramid",
+      "Decahedron",
+      "Polyhedron"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "Hexagon (2D) extruded becomes hexagonal prism (3D). Octagon (2D) extruded becomes octagonal prism (3D)."
+  },
+  {
+    "id": "word_009",
+    "type": "standard",
+    "question": "FLAT is to SOLID as PLANE is to ___",
+    "choices": [
+      "Surface",
+      "Space",
+      "Volume",
+      "Area",
+      "Depth"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "Flat describes 2D and solid describes 3D. A plane is 2D and volume is 3D. Dimensional property relationship."
+  },
+  {
+    "id": "word_010",
+    "type": "standard",
+    "question": "PERIMETER is to AREA as SURFACE AREA is to ___",
+    "choices": [
+      "Length",
+      "Volume",
+      "Depth",
+      "Width",
+      "Circumference"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "Perimeter measures the boundary of 2D; area measures the interior of 2D. Surface area measures the boundary of 3D; volume measures the interior of 3D."
+  },
+  {
+    "id": "word_011",
+    "type": "standard",
+    "question": "EDGE is to FACE as LINE is to ___",
+    "choices": [
+      "Point",
+      "Plane",
+      "Angle",
+      "Vertex",
+      "Segment"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "dimensional",
+    "explanation": "An edge is 1D and a face is 2D in solid geometry. A line is 1D and a plane is 2D. Each pair steps up one dimension."
+  },
+  {
+    "id": "word_012",
+    "type": "standard",
+    "question": "DIAMETER is to CIRCLE as AXIS is to ___",
+    "choices": [
+      "Sphere",
+      "Cylinder",
+      "Ellipsoid",
+      "Globe",
+      "Cone"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "subcategory": "dimensional",
+    "explanation": "A diameter passes through the center of a circle (2D). An axis passes through the center of a sphere (3D). Dimensional analogy of central measurement."
+  },
+  {
+    "id": "word_013",
+    "type": "standard",
+    "question": "SHADOW is to OBJECT as CROSS-SECTION is to ___",
+    "choices": [
+      "Outline",
+      "Solid",
+      "Silhouette",
+      "Profile",
+      "Slice"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "dimensional",
+    "explanation": "A shadow is a 2D projection of a 3D object. A cross-section is a 2D slice of a 3D solid. Both reduce dimension."
+  },
+  {
+    "id": "word_014",
+    "type": "standard",
+    "question": "RADIUS is to CIRCLE as EDGE is to ___",
+    "choices": [
+      "Cube",
+      "Square",
+      "Polygon",
+      "Vertex",
+      "Diagonal"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A radius defines the size of a circle. An edge defines the size of a square. Fundamental measurement to shape relationship."
+  },
+  {
+    "id": "word_015",
+    "type": "standard",
+    "question": "VERTEX is to EDGE as EDGE is to ___",
+    "choices": [
+      "Point",
+      "Face",
+      "Line",
+      "Angle",
+      "Corner"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "dimensional",
+    "explanation": "A vertex (0D) is one dimension below an edge (1D). An edge (1D) is one dimension below a face (2D). Sequential dimensional hierarchy."
+  },
+  {
+    "id": "word_016",
+    "type": "standard",
+    "question": "ELLIPSE is to ELLIPSOID as POLYGON is to ___",
+    "choices": [
+      "Polyhedron",
+      "Prism",
+      "Polygon mesh",
+      "Tessellation",
+      "Polytope"
+    ],
+    "correct": 0,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "An ellipse (2D) becomes an ellipsoid (3D). A polygon (2D) becomes a polyhedron (3D). 2D-to-3D generalization."
+  },
+  {
+    "id": "word_017",
+    "type": "standard",
+    "question": "MAP is to GLOBE as BLUEPRINT is to ___",
+    "choices": [
+      "Sketch",
+      "Model",
+      "Diagram",
+      "Draft",
+      "Layout"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A map is a 2D representation; a globe is its 3D counterpart. A blueprint is 2D; a model is its 3D counterpart."
+  },
+  {
+    "id": "word_018",
+    "type": "standard",
+    "question": "DRAWING is to SCULPTURE as PHOTOGRAPH is to ___",
+    "choices": [
+      "Painting",
+      "Hologram",
+      "Portrait",
+      "Negative",
+      "Print"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "dimensional",
+    "explanation": "A drawing is a 2D art form; a sculpture is 3D. A photograph is 2D; a hologram is 3D. Artistic dimensional upgrade."
+  },
+  {
+    "id": "word_019",
+    "type": "standard",
+    "question": "ANGLE is to SOLID ANGLE as RADIAN is to ___",
+    "choices": [
+      "Degree",
+      "Steradian",
+      "Arc",
+      "Pi",
+      "Gradient"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "dimensional",
+    "explanation": "An angle is a 2D measurement; a solid angle is 3D. A radian measures 2D angles; a steradian measures 3D solid angles."
+  },
+  {
+    "id": "word_020",
+    "type": "standard",
+    "question": "COORDINATE is to PLANE as ORDERED TRIPLE is to ___",
+    "choices": [
+      "Line",
+      "Space",
+      "Grid",
+      "Matrix",
+      "Lattice"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "dimensional",
+    "explanation": "A coordinate pair locates a point on a 2D plane. An ordered triple locates a point in 3D space. Dimensional location system."
+  },
+  {
+    "id": "word_021",
+    "type": "standard",
+    "question": "PARABOLA is to PARABOLOID as HYPERBOLA is to ___",
+    "choices": [
+      "Ellipsoid",
+      "Hyperboloid",
+      "Hyperplane",
+      "Hypersphere",
+      "Hypercube"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "dimensional",
+    "explanation": "A parabola (2D curve) becomes a paraboloid (3D surface). A hyperbola (2D curve) becomes a hyperboloid (3D surface)."
+  },
+  {
+    "id": "word_022",
+    "type": "standard",
+    "question": "FLOOR PLAN is to BUILDING as PATTERN is to ___",
+    "choices": [
+      "Fabric",
+      "Garment",
+      "Design",
+      "Template",
+      "Sketch"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A floor plan is the 2D layout for a 3D building. A sewing pattern is the 2D layout for a 3D garment."
+  },
+  {
+    "id": "word_023",
+    "type": "standard",
+    "question": "NET is to POLYHEDRON as TEMPLATE is to ___",
+    "choices": [
+      "Document",
+      "Box",
+      "Folder",
+      "Envelope",
+      "Package"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A geometric net unfolds a 3D polyhedron into 2D. A template unfolds a 3D box into a flat 2D cutout."
+  },
+  {
+    "id": "word_024",
+    "type": "standard",
+    "question": "CONTOUR is to TERRAIN as OUTLINE is to ___",
+    "choices": [
+      "Sketch",
+      "Form",
+      "Border",
+      "Profile",
+      "Frame"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "dimensional",
+    "explanation": "A contour line represents 3D terrain in 2D. An outline represents a 3D form in 2D. Dimensional reduction relationship."
+  },
+  {
+    "id": "word_025",
+    "type": "standard",
+    "question": "SPIRAL is to HELIX as ARC is to ___",
+    "choices": [
+      "Circle",
+      "Coil",
+      "Loop",
+      "Ring",
+      "Curve"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "dimensional",
+    "explanation": "A spiral is a 2D curve; a helix is its 3D counterpart. An arc is a 2D curve; a coil is its 3D counterpart extending through space."
+  },
+  {
+    "id": "word_026",
+    "type": "standard",
+    "question": "ENTROPY is to ORDER as CHAOS is to ___",
+    "choices": [
+      "Disorder",
+      "System",
+      "Anarchy",
+      "Confusion",
+      "Randomness"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Entropy is the antithesis of order. Chaos is the antithesis of system. Abstract opposition of structure vs. dissolution."
+  },
+  {
+    "id": "word_027",
+    "type": "standard",
+    "question": "PARADOX is to LOGIC as ILLUSION is to ___",
+    "choices": [
+      "Magic",
+      "Reality",
+      "Deception",
+      "Mirage",
+      "Fantasy"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A paradox contradicts logic. An illusion contradicts reality. Both are apparent violations of their counterparts."
+  },
+  {
+    "id": "word_028",
+    "type": "standard",
+    "question": "CATALYST is to REACTION as MUSE is to ___",
+    "choices": [
+      "Art",
+      "Inspiration",
+      "Creativity",
+      "Poetry",
+      "Painting"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A catalyst initiates or accelerates a reaction. A muse initiates or accelerates creativity. Both are triggering agents."
+  },
+  {
+    "id": "word_029",
+    "type": "standard",
+    "question": "SILENCE is to SOUND as VACUUM is to ___",
+    "choices": [
+      "Space",
+      "Matter",
+      "Air",
+      "Emptiness",
+      "Void"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Silence is the absence of sound. A vacuum is the absence of matter. Both represent total absence of their counterpart."
+  },
+  {
+    "id": "word_030",
+    "type": "standard",
+    "question": "HYPOTHESIS is to THEORY as SUSPICION is to ___",
+    "choices": [
+      "Doubt",
+      "Conviction",
+      "Accusation",
+      "Hunch",
+      "Certainty"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A hypothesis, when supported by evidence, becomes a theory. A suspicion, when supported by evidence, becomes a conviction. Escalation of certainty."
+  },
+  {
+    "id": "word_031",
+    "type": "standard",
+    "question": "METAPHOR is to LANGUAGE as SYMBOL is to ___",
+    "choices": [
+      "Sign",
+      "Culture",
+      "Icon",
+      "Emblem",
+      "Image"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A metaphor conveys meaning indirectly through language. A symbol conveys meaning indirectly through culture. Indirect representation within a system."
+  },
+  {
+    "id": "word_032",
+    "type": "standard",
+    "question": "NOSTALGIA is to PAST as ANXIETY is to ___",
+    "choices": [
+      "Present",
+      "Future",
+      "Fear",
+      "Worry",
+      "Stress"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Nostalgia is an emotional response directed at the past. Anxiety is an emotional response directed at the future. Temporal emotional orientation."
+  },
+  {
+    "id": "word_033",
+    "type": "standard",
+    "question": "IRONY is to EXPECTATION as SATIRE is to ___",
+    "choices": [
+      "Humor",
+      "Society",
+      "Comedy",
+      "Mockery",
+      "Parody"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Irony subverts expectation. Satire subverts society. Both use indirection to undermine their targets."
+  },
+  {
+    "id": "word_034",
+    "type": "standard",
+    "question": "CONSCIENCE is to MORALITY as COMPASS is to ___",
+    "choices": [
+      "Direction",
+      "Navigation",
+      "North",
+      "Map",
+      "Bearing"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Conscience is the internal guide for morality. A compass is the instrument guide for navigation. Internal guidance relationship."
+  },
+  {
+    "id": "word_035",
+    "type": "standard",
+    "question": "CIPHER is to MESSAGE as MASK is to ___",
+    "choices": [
+      "Face",
+      "Identity",
+      "Disguise",
+      "Costume",
+      "Persona"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A cipher conceals a message. A mask conceals identity. Both are instruments of concealment."
+  },
+  {
+    "id": "word_036",
+    "type": "standard",
+    "question": "PRECEDENT is to LAW as AXIOM is to ___",
+    "choices": [
+      "Theorem",
+      "Mathematics",
+      "Proof",
+      "Logic",
+      "Formula"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A precedent is a foundational assumption in law. An axiom is a foundational assumption in mathematics. Foundational principle within a discipline."
+  },
+  {
+    "id": "word_037",
+    "type": "standard",
+    "question": "TABOO is to SOCIETY as HERESY is to ___",
+    "choices": [
+      "Sin",
+      "Religion",
+      "Blasphemy",
+      "Church",
+      "Dogma"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A taboo is a forbidden act within society. Heresy is a forbidden belief within religion. Prohibited transgression within a system."
+  },
+  {
+    "id": "word_038",
+    "type": "standard",
+    "question": "OXYMORON is to CONTRADICTION as TAUTOLOGY is to ___",
+    "choices": [
+      "Repetition",
+      "Redundancy",
+      "Agreement",
+      "Emphasis",
+      "Pleonasm"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "abstract_conceptual",
+    "explanation": "An oxymoron combines contradictory terms. A tautology combines redundant terms. Both are rhetorical devices defined by the logical relation of their parts."
+  },
+  {
+    "id": "word_039",
+    "type": "standard",
+    "question": "EMPATHY is to EMOTION as TELEPATHY is to ___",
+    "choices": [
+      "Mind",
+      "Thought",
+      "Feeling",
+      "Communication",
+      "Psyche"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Empathy is the ability to sense another's emotion. Telepathy is the ability to sense another's thought. Both involve perceiving another's internal state."
+  },
+  {
+    "id": "word_040",
+    "type": "standard",
+    "question": "CATHARSIS is to GRIEF as EPIPHANY is to ___",
+    "choices": [
+      "Joy",
+      "Confusion",
+      "Revelation",
+      "Understanding",
+      "Wonder"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Catharsis is the release of grief. An epiphany is the release of confusion. Both are moments of sudden resolution."
+  },
+  {
+    "id": "word_041",
+    "type": "standard",
+    "question": "ALLEGORY is to NARRATIVE as PARABLE is to ___",
+    "choices": [
+      "Fable",
+      "Lesson",
+      "Story",
+      "Myth",
+      "Sermon"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "abstract_conceptual",
+    "explanation": "An allegory uses narrative to convey hidden meaning. A parable uses a short story to convey a lesson. Extended vs. concise symbolic teaching."
+  },
+  {
+    "id": "word_042",
+    "type": "standard",
+    "question": "EQUILIBRIUM is to FORCES as CONSENSUS is to ___",
+    "choices": [
+      "Agreement",
+      "Opinions",
+      "Majority",
+      "Debate",
+      "Votes"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Equilibrium is the balance of opposing forces. Consensus is the balance of differing opinions. Both represent harmonious resolution."
+  },
+  {
+    "id": "word_043",
+    "type": "standard",
+    "question": "DIASPORA is to HOMELAND as EXILE is to ___",
+    "choices": [
+      "Prison",
+      "Country",
+      "Banishment",
+      "Refuge",
+      "Kingdom"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A diaspora is a group dispersed from their homeland. An exile is a person removed from their country. Forced separation from place of origin."
+  },
+  {
+    "id": "word_044",
+    "type": "standard",
+    "question": "MICROCOSM is to MACROCOSM as SAMPLE is to ___",
+    "choices": [
+      "Specimen",
+      "Population",
+      "Test",
+      "Example",
+      "Subset"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A microcosm is a small representation of a macrocosm. A sample is a small representation of a population. Small-to-large representative relationship."
+  },
+  {
+    "id": "word_045",
+    "type": "standard",
+    "question": "STIGMA is to SHAME as ACCOLADE is to ___",
+    "choices": [
+      "Award",
+      "Honor",
+      "Medal",
+      "Trophy",
+      "Prize"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A stigma marks someone with shame. An accolade marks someone with honor. Social marking with opposite valence."
+  },
+  {
+    "id": "word_046",
+    "type": "standard",
+    "question": "ABSTINENCE is to INDULGENCE as FRUGALITY is to ___",
+    "choices": [
+      "Poverty",
+      "Extravagance",
+      "Thrift",
+      "Wealth",
+      "Spending"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Abstinence is the opposite of indulgence in pleasure. Frugality is the opposite of extravagance in spending. Restraint vs. excess."
+  },
+  {
+    "id": "word_047",
+    "type": "standard",
+    "question": "APATHY is to PASSION as STAGNATION is to ___",
+    "choices": [
+      "Decay",
+      "Progress",
+      "Inertia",
+      "Stillness",
+      "Entropy"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Apathy is the absence of passion. Stagnation is the absence of progress. Both represent the null state of a dynamic quality."
+  },
+  {
+    "id": "word_048",
+    "type": "standard",
+    "question": "DOGMA is to SKEPTICISM as CERTAINTY is to ___",
+    "choices": [
+      "Knowledge",
+      "Doubt",
+      "Faith",
+      "Belief",
+      "Confusion"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Dogma is undermined by skepticism. Certainty is undermined by doubt. Both pairs oppose conviction with questioning."
+  },
+  {
+    "id": "word_049",
+    "type": "standard",
+    "question": "ZENITH is to NADIR as APEX is to ___",
+    "choices": [
+      "Base",
+      "Bottom",
+      "Nadir",
+      "Foundation",
+      "Trough"
+    ],
+    "correct": 0,
+    "difficulty": 3,
+    "subcategory": "abstract_conceptual",
+    "explanation": "Zenith is the highest point; nadir is the lowest. Apex is the highest point; base is the lowest. Extreme vertical opposition."
+  },
+  {
+    "id": "word_050",
+    "type": "standard",
+    "question": "GESTALT is to PARTS as SYMPHONY is to ___",
+    "choices": [
+      "Orchestra",
+      "Notes",
+      "Movement",
+      "Melody",
+      "Harmony"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "abstract_conceptual",
+    "explanation": "A gestalt is a whole greater than its parts. A symphony is a whole greater than its individual notes. Emergent wholeness from components."
+  },
+  {
+    "id": "word_051",
+    "type": "standard",
+    "question": "BRUSH is to PAINTER as SCALPEL is to ___",
+    "choices": [
+      "Doctor",
+      "Surgeon",
+      "Nurse",
+      "Butcher",
+      "Knife"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A brush is the primary instrument of a painter. A scalpel is the primary instrument of a surgeon. Specialized tool to practitioner."
+  },
+  {
+    "id": "word_052",
+    "type": "standard",
+    "question": "LENS is to FOCUS as FILTER is to ___",
+    "choices": [
+      "Block",
+      "Purify",
+      "Screen",
+      "Clean",
+      "Separate"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "The purpose of a lens is to focus light. The purpose of a filter is to purify by removing impurities. Object to primary function."
+  },
+  {
+    "id": "word_053",
+    "type": "standard",
+    "question": "RUDDER is to STEERING as ANCHOR is to ___",
+    "choices": [
+      "Stopping",
+      "Mooring",
+      "Sinking",
+      "Holding",
+      "Docking"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A rudder's function is steering a vessel. An anchor's function is mooring a vessel. Nautical device to function."
+  },
+  {
+    "id": "word_054",
+    "type": "standard",
+    "question": "THERMOSTAT is to TEMPERATURE as GOVERNOR is to ___",
+    "choices": [
+      "State",
+      "Speed",
+      "Power",
+      "Law",
+      "Regulation"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "function_purpose",
+    "explanation": "A thermostat regulates temperature. A governor (mechanical device) regulates speed. Regulatory device to the variable it controls."
+  },
+  {
+    "id": "word_055",
+    "type": "standard",
+    "question": "FULCRUM is to LEVER as PIVOT is to ___",
+    "choices": [
+      "Wheel",
+      "Hinge",
+      "Axle",
+      "Joint",
+      "Bearing"
+    ],
+    "correct": 2,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A fulcrum is the fixed support point for a lever. A pivot is the fixed support point for an axle. Support point to the mechanism it enables."
+  },
+  {
+    "id": "word_056",
+    "type": "standard",
+    "question": "BALLAST is to STABILITY as INSULATION is to ___",
+    "choices": [
+      "Warmth",
+      "Retention",
+      "Protection",
+      "Barrier",
+      "Comfort"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "Ballast provides stability to a vessel. Insulation provides retention of heat. Material to its functional purpose."
+  },
+  {
+    "id": "word_057",
+    "type": "standard",
+    "question": "SEXTANT is to NAVIGATION as SPECTROMETER is to ___",
+    "choices": [
+      "Measurement",
+      "Analysis",
+      "Chemistry",
+      "Wavelength",
+      "Detection"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "function_purpose",
+    "explanation": "A sextant is an instrument used for navigation. A spectrometer is an instrument used for chemical analysis. Scientific instrument to discipline."
+  },
+  {
+    "id": "word_058",
+    "type": "standard",
+    "question": "DAM is to WATER as LEVEE is to ___",
+    "choices": [
+      "River",
+      "Flood",
+      "Rain",
+      "Current",
+      "Tide"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A dam controls the flow of water. A levee controls the spread of a flood. Barrier structure to the force it contains."
+  },
+  {
+    "id": "word_059",
+    "type": "standard",
+    "question": "GYROSCOPE is to ORIENTATION as BAROMETER is to ___",
+    "choices": [
+      "Weather",
+      "Pressure",
+      "Altitude",
+      "Humidity",
+      "Wind"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "function_purpose",
+    "explanation": "A gyroscope measures orientation. A barometer measures pressure. Measuring instrument to the quantity it measures."
+  },
+  {
+    "id": "word_060",
+    "type": "standard",
+    "question": "MORTAR is to BINDING as RIVET is to ___",
+    "choices": [
+      "Piercing",
+      "Fastening",
+      "Welding",
+      "Bolting",
+      "Clamping"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "function_purpose",
+    "explanation": "Mortar serves the function of binding bricks. A rivet serves the function of fastening metal. Construction material to its joining function."
+  },
+  {
+    "id": "word_061",
+    "type": "standard",
+    "question": "ANESTHETIC is to PAIN as AMNESTY is to ___",
+    "choices": [
+      "Crime",
+      "Punishment",
+      "Forgiveness",
+      "Mercy",
+      "Pardon"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "function_purpose",
+    "explanation": "An anesthetic eliminates pain. Amnesty eliminates punishment. Both remove a negative consequence."
+  },
+  {
+    "id": "word_062",
+    "type": "standard",
+    "question": "CATALYST is to ACCELERATION as INHIBITOR is to ___",
+    "choices": [
+      "Prevention",
+      "Retardation",
+      "Blockage",
+      "Cessation",
+      "Obstruction"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "function_purpose",
+    "explanation": "A catalyst's function is acceleration of a reaction. An inhibitor's function is retardation of a reaction. Opposite functional agents."
+  },
+  {
+    "id": "word_063",
+    "type": "standard",
+    "question": "BUOY is to MARKING as BEACON is to ___",
+    "choices": [
+      "Light",
+      "Signaling",
+      "Warning",
+      "Guiding",
+      "Shining"
+    ],
+    "correct": 3,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A buoy serves the function of marking a location at sea. A beacon serves the function of guiding travelers. Navigational aid to its primary function."
+  },
+  {
+    "id": "word_064",
+    "type": "standard",
+    "question": "CRUCIBLE is to MELTING as CENTRIFUGE is to ___",
+    "choices": [
+      "Spinning",
+      "Separation",
+      "Mixing",
+      "Heating",
+      "Filtering"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "function_purpose",
+    "explanation": "A crucible is a vessel used for melting substances. A centrifuge is a device used for separation of components. Laboratory apparatus to process."
+  },
+  {
+    "id": "word_065",
+    "type": "standard",
+    "question": "FUSE is to PROTECTION as VALVE is to ___",
+    "choices": [
+      "Flow",
+      "Regulation",
+      "Pressure",
+      "Pipe",
+      "Control"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A fuse provides protection against electrical overload. A valve provides regulation of fluid flow. Safety/control device to function."
+  },
+  {
+    "id": "word_066",
+    "type": "standard",
+    "question": "ARBITRATOR is to DISPUTE as MEDIATOR is to ___",
+    "choices": [
+      "Agreement",
+      "Negotiation",
+      "Conflict",
+      "Settlement",
+      "Compromise"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "function_purpose",
+    "explanation": "An arbitrator resolves a dispute with binding decision. A mediator facilitates resolution of a conflict. Third-party resolver to the problem addressed."
+  },
+  {
+    "id": "word_067",
+    "type": "standard",
+    "question": "CONDUIT is to TRANSMISSION as RESERVOIR is to ___",
+    "choices": [
+      "Water",
+      "Storage",
+      "Supply",
+      "Collection",
+      "Distribution"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A conduit serves the function of transmission. A reservoir serves the function of storage. Infrastructure to its primary function."
+  },
+  {
+    "id": "word_068",
+    "type": "standard",
+    "question": "PRISM is to DISPERSION as MIRROR is to ___",
+    "choices": [
+      "Image",
+      "Reflection",
+      "Light",
+      "Reversal",
+      "Surface"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "function_purpose",
+    "explanation": "A prism's function is dispersion of light into a spectrum. A mirror's function is reflection of light. Optical device to its primary function."
+  },
+  {
+    "id": "word_069",
+    "type": "standard",
+    "question": "RETORT is to DISTILLATION as AUTOCLAVE is to ___",
+    "choices": [
+      "Heating",
+      "Sterilization",
+      "Compression",
+      "Cooking",
+      "Pressurizing"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "function_purpose",
+    "explanation": "A retort is apparatus used for distillation. An autoclave is apparatus used for sterilization. Laboratory vessel to its primary process."
+  },
+  {
+    "id": "word_070",
+    "type": "standard",
+    "question": "ABACUS is to CALCULATION as ASTROLABE is to ___",
+    "choices": [
+      "Astronomy",
+      "Observation",
+      "Timekeeping",
+      "Navigation",
+      "Measurement"
+    ],
+    "correct": 3,
+    "difficulty": 3,
+    "subcategory": "function_purpose",
+    "explanation": "An abacus is an ancient tool for calculation. An astrolabe is an ancient tool for navigation. Historical instrument to function."
+  },
+  {
+    "id": "word_071",
+    "type": "standard",
+    "question": "WARM is to SCORCHING as COOL is to ___",
+    "choices": [
+      "Cold",
+      "Frigid",
+      "Chilly",
+      "Freezing",
+      "Frosty"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "Warm is a mild form; scorching is an extreme form of heat. Cool is a mild form; frigid is an extreme form of cold. Degree of intensity."
+  },
+  {
+    "id": "word_072",
+    "type": "standard",
+    "question": "ANNOYED is to FURIOUS as PLEASED is to ___",
+    "choices": [
+      "Happy",
+      "Ecstatic",
+      "Content",
+      "Satisfied",
+      "Glad"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "Annoyed is mild displeasure; furious is extreme displeasure. Pleased is mild satisfaction; ecstatic is extreme satisfaction. Intensity escalation."
+  },
+  {
+    "id": "word_073",
+    "type": "standard",
+    "question": "DRIZZLE is to DELUGE as BREEZE is to ___",
+    "choices": [
+      "Wind",
+      "Gale",
+      "Gust",
+      "Tornado",
+      "Tempest"
+    ],
+    "correct": 4,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "A drizzle is a mild rain; a deluge is an extreme rain. A breeze is mild wind; a tempest is an extreme wind. Weather intensity escalation."
+  },
+  {
+    "id": "word_074",
+    "type": "standard",
+    "question": "MURMUR is to SHOUT as GLANCE is to ___",
+    "choices": [
+      "Look",
+      "Stare",
+      "Peek",
+      "Gaze",
+      "Glimpse"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "A murmur is a soft sound; a shout is a loud one. A glance is a brief look; a stare is a prolonged intense one. Intensity of sensory action."
+  },
+  {
+    "id": "word_075",
+    "type": "standard",
+    "question": "FONDNESS is to DEVOTION as INTEREST is to ___",
+    "choices": [
+      "Curiosity",
+      "Obsession",
+      "Fascination",
+      "Hobby",
+      "Passion"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "Fondness is mild affection; devotion is extreme affection. Interest is mild engagement; obsession is extreme engagement. Escalation of emotional attachment."
+  },
+  {
+    "id": "word_076",
+    "type": "standard",
+    "question": "DAMP is to SATURATED as TIRED is to ___",
+    "choices": [
+      "Weary",
+      "Exhausted",
+      "Sleepy",
+      "Fatigued",
+      "Drowsy"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "Damp is slightly wet; saturated is completely wet. Tired is slightly fatigued; exhausted is completely fatigued. Degree of completion."
+  },
+  {
+    "id": "word_077",
+    "type": "standard",
+    "question": "DISLIKE is to LOATHE as ADMIRE is to ___",
+    "choices": [
+      "Respect",
+      "Revere",
+      "Like",
+      "Appreciate",
+      "Esteem"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "Dislike is mild aversion; loathe is extreme aversion. Admire is mild regard; revere is extreme regard. Intensity of emotional judgment."
+  },
+  {
+    "id": "word_078",
+    "type": "standard",
+    "question": "TRICKLE is to TORRENT as FLICKER is to ___",
+    "choices": [
+      "Flame",
+      "Blaze",
+      "Spark",
+      "Glow",
+      "Flash"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "A trickle is a weak flow; a torrent is an overwhelming flow. A flicker is a weak light; a blaze is an overwhelming light. Intensity of output."
+  },
+  {
+    "id": "word_079",
+    "type": "standard",
+    "question": "SUGGESTION is to DEMAND as REQUEST is to ___",
+    "choices": [
+      "Question",
+      "Command",
+      "Plea",
+      "Order",
+      "Wish"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "A suggestion is a mild proposal; a demand is a forceful one. A request is a polite ask; a command is a forceful one. Escalation of assertiveness."
+  },
+  {
+    "id": "word_080",
+    "type": "standard",
+    "question": "SKEPTICAL is to INCREDULOUS as CAUTIOUS is to ___",
+    "choices": [
+      "Careful",
+      "Paranoid",
+      "Wary",
+      "Prudent",
+      "Timid"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "Skeptical is moderate doubt; incredulous is extreme doubt. Cautious is moderate wariness; paranoid is extreme wariness. Escalation of suspicion."
+  },
+  {
+    "id": "word_081",
+    "type": "standard",
+    "question": "APPREHENSION is to TERROR as SADNESS is to ___",
+    "choices": [
+      "Grief",
+      "Despair",
+      "Melancholy",
+      "Sorrow",
+      "Depression"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "Apprehension is mild fear; terror is extreme fear. Sadness is mild sorrow; despair is extreme, total sorrow. Emotional intensity escalation."
+  },
+  {
+    "id": "word_082",
+    "type": "standard",
+    "question": "BLEMISH is to DISFIGUREMENT as MISTAKE is to ___",
+    "choices": [
+      "Error",
+      "Catastrophe",
+      "Blunder",
+      "Failure",
+      "Accident"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "A blemish is a minor flaw; disfigurement is a severe flaw. A mistake is a minor error; a catastrophe is a severe error in outcome. Severity escalation."
+  },
+  {
+    "id": "word_083",
+    "type": "standard",
+    "question": "QUIVER is to CONVULSE as SIGH is to ___",
+    "choices": [
+      "Breathe",
+      "Gasp",
+      "Whisper",
+      "Exhale",
+      "Sob"
+    ],
+    "correct": 4,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "A quiver is a mild involuntary movement; a convulsion is a violent one. A sigh is a mild breath expression; a sob is a violent one. Bodily intensity."
+  },
+  {
+    "id": "word_084",
+    "type": "standard",
+    "question": "PERTURBATION is to UPHEAVAL as NUISANCE is to ___",
+    "choices": [
+      "Annoyance",
+      "Calamity",
+      "Problem",
+      "Disturbance",
+      "Irritation"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "Perturbation is a mild disturbance; upheaval is a massive one. A nuisance is a mild problem; a calamity is a massive one. Scale of disruption."
+  },
+  {
+    "id": "word_085",
+    "type": "standard",
+    "question": "RELUCTANCE is to REFUSAL as INCLINATION is to ___",
+    "choices": [
+      "Preference",
+      "Compulsion",
+      "Tendency",
+      "Desire",
+      "Whim"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "degree_intensity",
+    "explanation": "Reluctance is mild resistance; refusal is absolute resistance. Inclination is mild motivation; compulsion is irresistible motivation. Degree of resolve."
+  },
+  {
+    "id": "word_086",
+    "type": "standard",
+    "question": "RIPPLE is to TSUNAMI as TREMOR is to ___",
+    "choices": [
+      "Vibration",
+      "Earthquake",
+      "Shock",
+      "Quake",
+      "Shudder"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "A ripple is a small water disturbance; a tsunami is a catastrophic one. A tremor is a small ground disturbance; an earthquake is a catastrophic one."
+  },
+  {
+    "id": "word_087",
+    "type": "standard",
+    "question": "SMIRK is to CACHINNATION as FROWN is to ___",
+    "choices": [
+      "Scowl",
+      "Grimace",
+      "Weeping",
+      "Glare",
+      "Wailing"
+    ],
+    "correct": 4,
+    "difficulty": 3,
+    "subcategory": "degree_intensity",
+    "explanation": "A smirk is a mild expression of amusement; cachinnation is loud, uncontrolled laughter. A frown is a mild expression of displeasure; wailing is loud, uncontrolled crying."
+  },
+  {
+    "id": "word_088",
+    "type": "standard",
+    "question": "NIBBLE is to DEVOUR as SIP is to ___",
+    "choices": [
+      "Drink",
+      "Guzzle",
+      "Taste",
+      "Swallow",
+      "Gulp"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "degree_intensity",
+    "explanation": "To nibble is to eat delicately; to devour is to eat voraciously. To sip is to drink delicately; to guzzle is to drink voraciously."
+  },
+  {
+    "id": "word_089",
+    "type": "standard",
+    "question": "PENCHANT is to MANIA as PREFERENCE is to ___",
+    "choices": [
+      "Choice",
+      "Fixation",
+      "Fancy",
+      "Liking",
+      "Taste"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "degree_intensity",
+    "explanation": "A penchant is a moderate fondness; mania is an extreme, uncontrollable one. A preference is a moderate choice; a fixation is an extreme, uncontrollable one."
+  },
+  {
+    "id": "word_090",
+    "type": "standard",
+    "question": "MIST is to FOG as HAZE is to ___",
+    "choices": [
+      "Smog",
+      "Cloud",
+      "Vapor",
+      "Murk",
+      "Steam"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "subcategory": "degree_intensity",
+    "explanation": "Mist is a light obscuring of visibility; fog is denser. Haze is a light atmospheric obscuring; smog is denser and more severe."
+  },
+  {
+    "id": "word_091",
+    "type": "standard",
+    "question": "CHAPTER is to BOOK as STANZA is to ___",
+    "choices": [
+      "Song",
+      "Poem",
+      "Verse",
+      "Lyric",
+      "Ballad"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "A chapter is a section of a book. A stanza is a section of a poem. Structural subdivision to the complete work."
+  },
+  {
+    "id": "word_092",
+    "type": "standard",
+    "question": "CELL is to ORGANISM as BRICK is to ___",
+    "choices": [
+      "Wall",
+      "Building",
+      "House",
+      "Mortar",
+      "Structure"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "A cell is the basic unit of an organism. A brick is the basic unit of a building. Fundamental component to complete structure."
+  },
+  {
+    "id": "word_093",
+    "type": "standard",
+    "question": "PIXEL is to IMAGE as NOTE is to ___",
+    "choices": [
+      "Sound",
+      "Melody",
+      "Scale",
+      "Chord",
+      "Tone"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "A pixel is the smallest element of an image. A note is the smallest element of a melody. Atomic unit to the composed whole."
+  },
+  {
+    "id": "word_094",
+    "type": "standard",
+    "question": "SCENE is to ACT as ACT is to ___",
+    "choices": [
+      "Stage",
+      "Play",
+      "Performance",
+      "Script",
+      "Theater"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "A scene is a part of an act. An act is a part of a play. Nested hierarchical part-to-whole relationship."
+  },
+  {
+    "id": "word_095",
+    "type": "standard",
+    "question": "TRIBUTARY is to RIVER as BRANCH is to ___",
+    "choices": [
+      "Tree",
+      "Trunk",
+      "Limb",
+      "Root",
+      "Stem"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "A tributary feeds into a river as a smaller component. A branch extends from a trunk as a smaller component. Subordinate part to main body."
+  },
+  {
+    "id": "word_096",
+    "type": "standard",
+    "question": "AMENDMENT is to CONSTITUTION as APPENDIX is to ___",
+    "choices": [
+      "Body",
+      "Book",
+      "Document",
+      "Report",
+      "Text"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "An amendment is an addition to a constitution. An appendix is an addition to a book. Supplementary part added to a larger whole."
+  },
+  {
+    "id": "word_097",
+    "type": "standard",
+    "question": "ARCHIPELAGO is to ISLAND as CONSTELLATION is to ___",
+    "choices": [
+      "Galaxy",
+      "Star",
+      "Planet",
+      "Nebula",
+      "Sun"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "An archipelago is a group of islands. A constellation is a group of stars. Collective whole composed of individual units."
+  },
+  {
+    "id": "word_098",
+    "type": "standard",
+    "question": "MOVEMENT is to SYMPHONY as CANTO is to ___",
+    "choices": [
+      "Song",
+      "Epic",
+      "Verse",
+      "Poem",
+      "Ballad"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "part_to_whole",
+    "explanation": "A movement is a major section of a symphony. A canto is a major section of an epic poem. Structural division within a large artistic work."
+  },
+  {
+    "id": "word_099",
+    "type": "standard",
+    "question": "TESSERA is to MOSAIC as STITCH is to ___",
+    "choices": [
+      "Thread",
+      "Tapestry",
+      "Needle",
+      "Fabric",
+      "Pattern"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "part_to_whole",
+    "explanation": "A tessera is one tile piece of a mosaic. A stitch is one loop unit of a tapestry. Minimal repeated element forming the complete artwork."
+  },
+  {
+    "id": "word_100",
+    "type": "standard",
+    "question": "SYLLABLE is to WORD as WORD is to ___",
+    "choices": [
+      "Letter",
+      "Sentence",
+      "Paragraph",
+      "Phrase",
+      "Language"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "part_to_whole",
+    "explanation": "A syllable is a component of a word. A word is a component of a sentence. Nested linguistic hierarchy."
+  },
+  {
+    "id": "word_101",
+    "type": "standard",
+    "question": "TOOTH is to COG as COG is to ___",
+    "choices": [
+      "Gear",
+      "Machine",
+      "Wheel",
+      "Mechanism",
+      "Engine"
+    ],
+    "correct": 0,
+    "difficulty": 2,
+    "subcategory": "part_to_whole",
+    "explanation": "A tooth is a part of a cog. A cog is a part of a gear assembly. Nested mechanical part-to-whole."
+  },
+  {
+    "id": "word_102",
+    "type": "standard",
+    "question": "PLATOON is to BATTALION as BATTALION is to ___",
+    "choices": [
+      "Company",
+      "Regiment",
+      "Brigade",
+      "Division",
+      "Army"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "part_to_whole",
+    "explanation": "A platoon is a subdivision of a battalion. A battalion is a subdivision of a regiment. Military organizational hierarchy."
+  },
+  {
+    "id": "word_103",
+    "type": "standard",
+    "question": "EPISODE is to SERIES as MEASURE is to ___",
+    "choices": [
+      "Song",
+      "Composition",
+      "Rhythm",
+      "Beat",
+      "Score"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "part_to_whole",
+    "explanation": "An episode is a unit within a series. A measure is a unit within a musical composition. Sequential part to serialized whole."
+  },
+  {
+    "id": "word_104",
+    "type": "standard",
+    "question": "FIBRE is to ROPE as FILAMENT is to ___",
+    "choices": [
+      "Wire",
+      "Cable",
+      "Thread",
+      "Light",
+      "String"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "part_to_whole",
+    "explanation": "A fibre is twisted together to form a rope. A filament is bundled together to form a cable. Thin strand combined into a thicker whole."
+  },
+  {
+    "id": "word_105",
+    "type": "standard",
+    "question": "VIGNETTE is to ANTHOLOGY as ANECDOTE is to ___",
+    "choices": [
+      "Story",
+      "Memoir",
+      "Biography",
+      "Tale",
+      "Novel"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "part_to_whole",
+    "explanation": "A vignette is a short piece within an anthology. An anecdote is a short story within a memoir. Brief narrative within a collected work."
+  },
+  {
+    "id": "word_106",
+    "type": "standard",
+    "question": "DROUGHT is to FAMINE as SPARK is to ___",
+    "choices": [
+      "Fire",
+      "Conflagration",
+      "Flame",
+      "Heat",
+      "Blaze"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "A drought causes famine. A spark causes a conflagration. Small initial cause leading to large-scale destructive effect."
+  },
+  {
+    "id": "word_107",
+    "type": "standard",
+    "question": "NEGLIGENCE is to ACCIDENT as PROVOCATION is to ___",
+    "choices": [
+      "Anger",
+      "Retaliation",
+      "Insult",
+      "Violence",
+      "Conflict"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "Negligence leads to an accident. Provocation leads to retaliation. A wrongful act causing a reactive consequence."
+  },
+  {
+    "id": "word_108",
+    "type": "standard",
+    "question": "VIRUS is to EPIDEMIC as RUMOR is to ___",
+    "choices": [
+      "Gossip",
+      "Panic",
+      "Scandal",
+      "Lie",
+      "Hysteria"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "cause_effect",
+    "explanation": "A virus spreads to cause an epidemic. A rumor spreads to cause panic. Contagion leading to widespread effect."
+  },
+  {
+    "id": "word_109",
+    "type": "standard",
+    "question": "EROSION is to CANYON as PRESSURE is to ___",
+    "choices": [
+      "Force",
+      "Diamond",
+      "Crack",
+      "Stress",
+      "Weight"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "Erosion over time creates a canyon. Pressure over time creates a diamond. Sustained natural force producing geological result."
+  },
+  {
+    "id": "word_110",
+    "type": "standard",
+    "question": "PRACTICE is to MASTERY as STUDY is to ___",
+    "choices": [
+      "Learning",
+      "Erudition",
+      "Knowledge",
+      "Education",
+      "Wisdom"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "Sustained practice leads to mastery of a skill. Sustained study leads to erudition. Diligent effort producing expertise."
+  },
+  {
+    "id": "word_111",
+    "type": "standard",
+    "question": "INFLAMMATION is to FEVER as DEHYDRATION is to ___",
+    "choices": [
+      "Dryness",
+      "Thirst",
+      "Fatigue",
+      "Dizziness",
+      "Headache"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "cause_effect",
+    "explanation": "Inflammation in the body causes fever. Dehydration in the body causes thirst. Physiological condition causing a symptom."
+  },
+  {
+    "id": "word_112",
+    "type": "standard",
+    "question": "COMPLACENCY is to DECLINE as INNOVATION is to ___",
+    "choices": [
+      "Invention",
+      "Progress",
+      "Change",
+      "Technology",
+      "Growth"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "Complacency leads to decline. Innovation leads to progress. Attitude or approach causing directional outcome."
+  },
+  {
+    "id": "word_113",
+    "type": "standard",
+    "question": "TREMOR is to LANDSLIDE as CRACK is to ___",
+    "choices": [
+      "Break",
+      "Collapse",
+      "Fracture",
+      "Split",
+      "Rupture"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "A tremor can trigger a landslide. A crack can trigger a structural collapse. Small structural failure escalating to catastrophic failure."
+  },
+  {
+    "id": "word_114",
+    "type": "standard",
+    "question": "HUBRIS is to DOWNFALL as PRUDENCE is to ___",
+    "choices": [
+      "Caution",
+      "Prosperity",
+      "Safety",
+      "Success",
+      "Wisdom"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "cause_effect",
+    "explanation": "Hubris (excessive pride) leads to downfall. Prudence (wise caution) leads to prosperity. Character trait causing its natural consequence."
+  },
+  {
+    "id": "word_115",
+    "type": "standard",
+    "question": "CENSORSHIP is to IGNORANCE as EDUCATION is to ___",
+    "choices": [
+      "School",
+      "Enlightenment",
+      "Knowledge",
+      "Learning",
+      "Literacy"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "cause_effect",
+    "explanation": "Censorship leads to ignorance by restricting information. Education leads to enlightenment by providing information. Opposing systemic causes with opposing effects."
+  },
+  {
+    "id": "word_116",
+    "type": "standard",
+    "question": "SEDIMENT is to STRATIFICATION as REPETITION is to ___",
+    "choices": [
+      "Monotony",
+      "Habituation",
+      "Boredom",
+      "Pattern",
+      "Routine"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "cause_effect",
+    "explanation": "Accumulated sediment causes stratification over time. Accumulated repetition causes habituation over time. Gradual accumulation producing systematic effect."
+  },
+  {
+    "id": "word_117",
+    "type": "standard",
+    "question": "OVERGRAZING is to DESERTIFICATION as OVERFISHING is to ___",
+    "choices": [
+      "Extinction",
+      "Depletion",
+      "Scarcity",
+      "Famine",
+      "Collapse"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "cause_effect",
+    "explanation": "Overgrazing causes desertification of land. Overfishing causes depletion of marine life. Overexploitation causing environmental degradation."
+  },
+  {
+    "id": "word_118",
+    "type": "standard",
+    "question": "FERMENTATION is to ALCOHOL as PHOTOSYNTHESIS is to ___",
+    "choices": [
+      "Light",
+      "Oxygen",
+      "Chlorophyll",
+      "Energy",
+      "Sugar"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "cause_effect",
+    "explanation": "Fermentation is the process that produces alcohol. Photosynthesis is the process that produces oxygen. Biological process to its primary product."
+  },
+  {
+    "id": "word_119",
+    "type": "standard",
+    "question": "APATHY is to NEGLECT as VIGILANCE is to ___",
+    "choices": [
+      "Awareness",
+      "Prevention",
+      "Safety",
+      "Watchfulness",
+      "Attention"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "cause_effect",
+    "explanation": "Apathy leads to neglect. Vigilance leads to prevention. An attitude producing its characteristic outcome."
+  },
+  {
+    "id": "word_120",
+    "type": "standard",
+    "question": "INDOCTRINATION is to CONFORMITY as LIBERATION is to ___",
+    "choices": [
+      "Freedom",
+      "Autonomy",
+      "Independence",
+      "Rebellion",
+      "Choice"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "cause_effect",
+    "explanation": "Indoctrination produces conformity in thought. Liberation produces autonomy in action. Systemic process shaping individual behavior."
+  },
+  {
+    "id": "word_121",
+    "type": "standard",
+    "question": "CHISEL is to SCULPTOR as AWL is to ___",
+    "choices": [
+      "Carpenter",
+      "Cobbler",
+      "Blacksmith",
+      "Tanner",
+      "Weaver"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "worker_tool",
+    "explanation": "A chisel is the primary tool of a sculptor. An awl is the primary tool of a cobbler for piercing leather. Specialized hand tool to artisan."
+  },
+  {
+    "id": "word_122",
+    "type": "standard",
+    "question": "TROWEL is to MASON as PLANE is to ___",
+    "choices": [
+      "Pilot",
+      "Carpenter",
+      "Woodworker",
+      "Builder",
+      "Joiner"
+    ],
+    "correct": 3,
+    "difficulty": 2,
+    "subcategory": "worker_tool",
+    "explanation": "A trowel is the primary tool of a mason. A plane is the primary tool of a joiner for smoothing wood. Hand tool to skilled tradesperson."
+  },
+  {
+    "id": "word_123",
+    "type": "standard",
+    "question": "PIPETTE is to CHEMIST as THEODOLITE is to ___",
+    "choices": [
+      "Architect",
+      "Surveyor",
+      "Engineer",
+      "Geologist",
+      "Cartographer"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "worker_tool",
+    "explanation": "A pipette is the instrument of a chemist. A theodolite is the instrument of a surveyor. Precision instrument to its professional user."
+  },
+  {
+    "id": "word_124",
+    "type": "standard",
+    "question": "GAVEL is to JUDGE as BATON is to ___",
+    "choices": [
+      "Runner",
+      "Conductor",
+      "Policeman",
+      "Majorette",
+      "Drummer"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "worker_tool",
+    "explanation": "A gavel is wielded by a judge to command authority. A baton is wielded by a conductor to direct musicians. Symbol of authority to profession."
+  },
+  {
+    "id": "word_125",
+    "type": "standard",
+    "question": "ADZE is to WOODWORKER as LANCET is to ___",
+    "choices": [
+      "Surgeon",
+      "Phlebotomist",
+      "Dentist",
+      "Nurse",
+      "Physician"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "worker_tool",
+    "explanation": "An adze is a specialized shaping tool for a woodworker. A lancet is a specialized cutting tool for a phlebotomist. Specialized blade to practitioner."
+  },
+  {
+    "id": "word_126",
+    "type": "standard",
+    "question": "STETHOSCOPE is to PHYSICIAN as OSCILLOSCOPE is to ___",
+    "choices": [
+      "Scientist",
+      "Electrician",
+      "Engineer",
+      "Technician",
+      "Physicist"
+    ],
+    "correct": 2,
+    "difficulty": 2,
+    "subcategory": "worker_tool",
+    "explanation": "A stethoscope is the diagnostic instrument of a physician. An oscilloscope is the diagnostic instrument of an engineer. Diagnostic scope to professional."
+  },
+  {
+    "id": "word_127",
+    "type": "standard",
+    "question": "PALETTE is to ARTIST as LAST is to ___",
+    "choices": [
+      "Tailor",
+      "Cobbler",
+      "Tanner",
+      "Shoemaker",
+      "Leatherworker"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "worker_tool",
+    "explanation": "A palette is essential equipment for an artist. A last (foot-shaped form) is essential equipment for a cobbler. Specialized workspace tool to craftsperson."
+  },
+  {
+    "id": "word_128",
+    "type": "standard",
+    "question": "LATHE is to TURNER as LOOM is to ___",
+    "choices": [
+      "Tailor",
+      "Weaver",
+      "Spinner",
+      "Knitter",
+      "Dyer"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "worker_tool",
+    "explanation": "A lathe is the machine operated by a turner. A loom is the machine operated by a weaver. Manufacturing machine to its operator."
+  },
+  {
+    "id": "word_129",
+    "type": "standard",
+    "question": "ANVIL is to BLACKSMITH as KILN is to ___",
+    "choices": [
+      "Baker",
+      "Potter",
+      "Bricklayer",
+      "Glassblower",
+      "Ceramicist"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "worker_tool",
+    "explanation": "An anvil is the essential workstation of a blacksmith. A kiln is the essential workstation of a potter. Heavy fixed equipment to craftsperson."
+  },
+  {
+    "id": "word_130",
+    "type": "standard",
+    "question": "PLUMB BOB is to MASON as CALIPERS is to ___",
+    "choices": [
+      "Carpenter",
+      "Machinist",
+      "Architect",
+      "Draftsman",
+      "Jeweler"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "worker_tool",
+    "explanation": "A plumb bob is a precision measuring tool for a mason. Calipers are a precision measuring tool for a machinist. Measuring device to tradesperson."
+  },
+  {
+    "id": "word_131",
+    "type": "standard",
+    "question": "CRUCIBLE is to METALLURGIST as MORTAR is to ___",
+    "choices": [
+      "Soldier",
+      "Pharmacist",
+      "Bricklayer",
+      "Chemist",
+      "Mason"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "worker_tool",
+    "explanation": "A crucible is a vessel used by a metallurgist. A mortar (and pestle) is a vessel used by a pharmacist. Grinding/processing vessel to professional."
+  },
+  {
+    "id": "word_132",
+    "type": "standard",
+    "question": "SHUTTLE is to WEAVER as BOBBIN is to ___",
+    "choices": [
+      "Tailor",
+      "Seamstress",
+      "Knitter",
+      "Spinner",
+      "Embroiderer"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "worker_tool",
+    "explanation": "A shuttle carries thread for a weaver. A bobbin holds thread for a seamstress. Thread-handling tool to textile worker."
+  },
+  {
+    "id": "word_133",
+    "type": "standard",
+    "question": "BURIN is to ENGRAVER as STYLUS is to ___",
+    "choices": [
+      "Writer",
+      "Sculptor",
+      "Scribe",
+      "Etcher",
+      "Calligrapher"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "worker_tool",
+    "explanation": "A burin is the pointed tool of an engraver. A stylus is the pointed writing tool of a scribe. Pointed inscription tool to practitioner."
+  },
+  {
+    "id": "word_134",
+    "type": "standard",
+    "question": "BELLOWS is to BLACKSMITH as BLOWPIPE is to ___",
+    "choices": [
+      "Plumber",
+      "Glassblower",
+      "Welder",
+      "Musician",
+      "Jeweler"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "worker_tool",
+    "explanation": "Bellows direct air for a blacksmith. A blowpipe directs air for a glassblower. Air-directing tool to heat-working artisan."
+  },
+  {
+    "id": "word_135",
+    "type": "standard",
+    "question": "RETORT is to ALCHEMIST as AUTOCLAVE is to ___",
+    "choices": [
+      "Pharmacist",
+      "Microbiologist",
+      "Surgeon",
+      "Chemist",
+      "Technician"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "worker_tool",
+    "explanation": "A retort is the vessel of an alchemist. An autoclave is the sterilization equipment of a microbiologist. Specialized vessel to scientist."
+  },
+  {
+    "id": "word_136",
+    "type": "standard",
+    "question": "EPHEMERAL is to PERMANENT as TRANSPARENT is to ___",
+    "choices": [
+      "Clear",
+      "Opaque",
+      "Translucent",
+      "Visible",
+      "Solid"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "antonym_contrast",
+    "explanation": "Ephemeral (short-lived) is the opposite of permanent. Transparent (see-through) is the opposite of opaque. Direct antonym pairing."
+  },
+  {
+    "id": "word_137",
+    "type": "standard",
+    "question": "LOQUACIOUS is to TACITURN as GREGARIOUS is to ___",
+    "choices": [
+      "Friendly",
+      "Reclusive",
+      "Shy",
+      "Introverted",
+      "Quiet"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Loquacious (talkative) opposes taciturn (silent). Gregarious (sociable) opposes reclusive (withdrawn). GRE-level antonym pairs."
+  },
+  {
+    "id": "word_138",
+    "type": "standard",
+    "question": "PROLIFIC is to BARREN as AFFLUENT is to ___",
+    "choices": [
+      "Poor",
+      "Destitute",
+      "Humble",
+      "Frugal",
+      "Modest"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "antonym_contrast",
+    "explanation": "Prolific (abundantly productive) opposes barren (yielding nothing). Affluent (abundantly wealthy) opposes destitute (having nothing)."
+  },
+  {
+    "id": "word_139",
+    "type": "standard",
+    "question": "BENEVOLENT is to MALEVOLENT as ALTRUISTIC is to ___",
+    "choices": [
+      "Generous",
+      "Selfish",
+      "Misanthropic",
+      "Egotistical",
+      "Narcissistic"
+    ],
+    "correct": 2,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Benevolent (wishing good) opposes malevolent (wishing ill). Altruistic (selflessly caring for others) opposes misanthropic (distrusting humanity)."
+  },
+  {
+    "id": "word_140",
+    "type": "standard",
+    "question": "VERBOSE is to CONCISE as ORNATE is to ___",
+    "choices": [
+      "Simple",
+      "Austere",
+      "Plain",
+      "Bare",
+      "Minimal"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "antonym_contrast",
+    "explanation": "Verbose (using excessive words) opposes concise (brief). Ornate (excessively decorated) opposes austere (severely plain)."
+  },
+  {
+    "id": "word_141",
+    "type": "standard",
+    "question": "UBIQUITOUS is to RARE as MUNDANE is to ___",
+    "choices": [
+      "Common",
+      "Extraordinary",
+      "Boring",
+      "Unusual",
+      "Exotic"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "antonym_contrast",
+    "explanation": "Ubiquitous (found everywhere) opposes rare (seldom found). Mundane (commonplace, ordinary) opposes extraordinary (remarkably unusual)."
+  },
+  {
+    "id": "word_142",
+    "type": "standard",
+    "question": "NASCENT is to MORIBUND as WAXING is to ___",
+    "choices": [
+      "Growing",
+      "Waning",
+      "Fading",
+      "Declining",
+      "Dimming"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Nascent (just beginning) opposes moribund (near death). Waxing (increasing) opposes waning (decreasing). Life-cycle antonyms."
+  },
+  {
+    "id": "word_143",
+    "type": "standard",
+    "question": "SANGUINE is to PESSIMISTIC as INTREPID is to ___",
+    "choices": [
+      "Brave",
+      "Timorous",
+      "Cautious",
+      "Fearful",
+      "Hesitant"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Sanguine (optimistic) opposes pessimistic. Intrepid (fearlessly bold) opposes timorous (full of fear). Confidence vs. fear antonyms."
+  },
+  {
+    "id": "word_144",
+    "type": "standard",
+    "question": "GARRULOUS is to RETICENT as PROFLIGATE is to ___",
+    "choices": [
+      "Wasteful",
+      "Parsimonious",
+      "Stingy",
+      "Economical",
+      "Thrifty"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Garrulous (excessively talkative) opposes reticent (reserved in speech). Profligate (recklessly wasteful) opposes parsimonious (excessively frugal)."
+  },
+  {
+    "id": "word_145",
+    "type": "standard",
+    "question": "TRANSIENT is to ENDURING as SUPERFICIAL is to ___",
+    "choices": [
+      "Shallow",
+      "Profound",
+      "Deep",
+      "Thorough",
+      "Intense"
+    ],
+    "correct": 1,
+    "difficulty": 2,
+    "subcategory": "antonym_contrast",
+    "explanation": "Transient (passing quickly) opposes enduring (lasting). Superficial (surface-level) opposes profound (deeply meaningful)."
+  },
+  {
+    "id": "word_146",
+    "type": "standard",
+    "question": "CACOPHONY is to HARMONY as DISCORD is to ___",
+    "choices": [
+      "Noise",
+      "Accord",
+      "Peace",
+      "Agreement",
+      "Unity"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "antonym_contrast",
+    "explanation": "Cacophony (harsh sound) opposes harmony (pleasant sound). Discord (disagreement) opposes accord (agreement). Conflict vs. alignment."
+  },
+  {
+    "id": "word_147",
+    "type": "standard",
+    "question": "OBSEQUIOUS is to DOMINEERING as SERVILE is to ___",
+    "choices": [
+      "Humble",
+      "Imperious",
+      "Submissive",
+      "Meek",
+      "Docile"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Obsequious (excessively compliant) opposes domineering (overbearingly controlling). Servile (slavishly submissive) opposes imperious (arrogantly commanding)."
+  },
+  {
+    "id": "word_148",
+    "type": "standard",
+    "question": "COPIOUS is to SCARCE as LAVISH is to ___",
+    "choices": [
+      "Generous",
+      "Meager",
+      "Sparse",
+      "Frugal",
+      "Scanty"
+    ],
+    "correct": 1,
+    "difficulty": 1,
+    "subcategory": "antonym_contrast",
+    "explanation": "Copious (abundant) opposes scarce (insufficient). Lavish (extravagantly generous) opposes meager (deficiently small). Abundance vs. scarcity."
+  },
+  {
+    "id": "word_149",
+    "type": "standard",
+    "question": "PELLUCID is to TURBID as ARTICULATE is to ___",
+    "choices": [
+      "Eloquent",
+      "Incoherent",
+      "Unclear",
+      "Muddled",
+      "Stammering"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Pellucid (transparently clear) opposes turbid (cloudy, muddled). Articulate (clearly expressed) opposes incoherent (unclear, disjointed). Clarity vs. obscurity."
+  },
+  {
+    "id": "word_150",
+    "type": "standard",
+    "question": "RECONDITE is to ACCESSIBLE as ABSTRUSE is to ___",
+    "choices": [
+      "Obscure",
+      "Lucid",
+      "Simple",
+      "Clear",
+      "Obvious"
+    ],
+    "correct": 1,
+    "difficulty": 3,
+    "subcategory": "antonym_contrast",
+    "explanation": "Recondite (obscure, difficult to understand) opposes accessible (easy to understand). Abstruse (hard to comprehend) opposes lucid (easily understood). GRE-level clarity antonyms."
+  }
+]

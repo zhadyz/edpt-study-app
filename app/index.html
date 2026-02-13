@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="EDPT Trainer - Prepare for the Air Force Electronic Data Processing Test with study, training, and mock test modes.">
+    <title>EDPT Trainer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">&#9889;</span>
+                <h1>EDPT Trainer</h1>
+            </div>
+            <nav class="mode-selector">
+                <button class="mode-btn active" data-mode="study">Study</button>
+                <button class="mode-btn" data-mode="training">Training</button>
+                <button class="mode-btn" data-mode="mock">Mock Test</button>
+            </nav>
+            <button class="stats-btn" id="statsBtn">Stats</button>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Home Screen -->
+            <section class="screen active" id="homeScreen">
+                <div class="hero">
+                    <h2>Master the EDPT</h2>
+                    <p>Practice arithmetic, number sequences, word analogies, and figure analogies.</p>
+                </div>
+
+                <div class="mode-cards">
+                    <div class="mode-card" data-mode="study">
+                        <div class="mode-card-icon">&#128218;</div>
+                        <h3>Study Mode</h3>
+                        <p>Practice at your own pace. Choose specific sections or mix it up.</p>
+                        <button class="btn btn-primary">Start Studying</button>
+                    </div>
+                    <div class="mode-card" data-mode="training">
+                        <div class="mode-card-icon">&#9201;</div>
+                        <h3>Training Mode</h3>
+                        <p>Beat the clock! Timed challenges to sharpen your speed.</p>
+                        <button class="btn btn-primary">Start Training</button>
+                    </div>
+                    <div class="mode-card" data-mode="mock">
+                        <div class="mode-card-icon">&#128221;</div>
+                        <h3>Mock Test</h3>
+                        <p>Full 128-question, 90-minute simulation of the real exam.</p>
+                        <button class="btn btn-primary">Start Mock Test</button>
+                    </div>
+                    <div class="mode-card warmup-card" data-mode="warmup">
+                        <div class="mode-card-icon">&#129504;</div>
+                        <h3>Mental Math</h3>
+                        <p>Quick-fire warmup! Speed drill with time pressure.</p>
+                        <button class="btn btn-primary" id="startWarmup">Start Warmup</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Setup Screen (for Study/Training mode configuration) -->
+            <section class="screen" id="setupScreen">
+                <div class="setup-container">
+                    <h2 id="setupTitle">Configure Your Session</h2>
+
+                    <div class="setup-section">
+                        <h3>Select Categories</h3>
+                        <div class="category-grid">
+                            <label class="category-checkbox">
+                                <input type="checkbox" value="arithmetic" checked>
+                                <span class="checkmark"></span>
+                                <span class="category-label">Arithmetic</span>
+                            </label>
+                            <label class="category-checkbox">
+                                <input type="checkbox" value="number_sequences" checked>
+                                <span class="checkmark"></span>
+                                <span class="category-label">Number Sequences</span>
+                            </label>
+                            <label class="category-checkbox">
+                                <input type="checkbox" value="word_analogies" checked>
+                                <span class="checkmark"></span>
+                                <span class="category-label">Word Analogies</span>
+                            </label>
+                            <label class="category-checkbox">
+                                <input type="checkbox" value="figure_analogies" checked>
+                                <span class="checkmark"></span>
+                                <span class="category-label">Figure Analogies</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="setup-section" id="questionCountSection">
+                        <h3>Number of Questions</h3>
+                        <div class="question-count-selector">
+                            <button class="count-btn" data-count="10">10</button>
+                            <button class="count-btn active" data-count="20">20</button>
+                            <button class="count-btn" data-count="50">50</button>
+                            <button class="count-btn" data-count="100">100</button>
+                        </div>
+                    </div>
+
+                    <div class="setup-section" id="timerSection">
+                        <h3>Time per Question</h3>
+                        <div class="timer-selector">
+                            <button class="timer-btn" data-time="0">No Timer</button>
+                            <button class="timer-btn" data-time="30">30s</button>
+                            <button class="timer-btn active" data-time="45">45s</button>
+                            <button class="timer-btn" data-time="60">60s</button>
+                        </div>
+                    </div>
+
+                    <div class="setup-actions">
+                        <button class="btn btn-secondary" id="backToHome">&larr; Back</button>
+                        <button class="btn btn-primary btn-large" id="startSession">Begin Session &rarr;</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Question Screen -->
+            <section class="screen" id="questionScreen">
+                <div class="question-header">
+                    <div class="progress-info">
+                        <span class="question-counter">Question <span id="currentQ">1</span> of <span
+                                id="totalQ">20</span></span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </div>
+                    <!-- Session timer for mock tests -->
+                    <div class="session-timer" id="sessionTimer" style="display: none;">
+                        <span class="session-timer-icon">&#128337;</span>
+                        <span class="session-timer-value" id="sessionTimerValue">1:30:00</span>
+                    </div>
+                    <div class="timer-display" id="timerDisplay">
+                        <span class="timer-icon">&#9201;</span>
+                        <span class="timer-value" id="timerValue">45</span>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <div class="category-badge" id="categoryBadge">Arithmetic</div>
+                    <div class="question-text" id="questionText">
+                        Loading question...
+                    </div>
+                    <!-- Figure area for SVG shape analogies -->
+                    <div class="figure-area" id="figureArea" style="display: none;"></div>
+
+                    <div class="choices-container" id="choicesContainer">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+
+                <div class="question-actions" style="justify-content: center;">
+                    <button class="btn btn-secondary" id="skipQuestion">Skip</button>
+                </div>
+            </section>
+
+            <!-- Results Screen -->
+            <section class="screen" id="resultsScreen">
+                <div class="results-container">
+                    <div class="results-header">
+                        <h2>Session Complete!</h2>
+                        <div class="score-circle">
+                            <span class="score-value" id="scoreValue">85</span>
+                            <span class="score-label">%</span>
+                        </div>
+                    </div>
+
+                    <div class="results-stats">
+                        <div class="stat-card">
+                            <span class="stat-value" id="correctCount">17</span>
+                            <span class="stat-label">Correct</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-value" id="incorrectCount">3</span>
+                            <span class="stat-label">Incorrect</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-value" id="avgTime">32s</span>
+                            <span class="stat-label">Avg Time</span>
+                        </div>
+                    </div>
+
+                    <div class="category-breakdown">
+                        <h3>Performance by Category</h3>
+                        <div class="breakdown-list" id="breakdownList">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button class="btn btn-secondary" id="reviewAnswers">Review Answers</button>
+                        <button class="btn btn-primary" id="newSession">New Session</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Screen -->
+            <section class="screen" id="statsScreen">
+                <div class="stats-container">
+                    <div class="stats-header">
+                        <h2>Your Statistics</h2>
+                        <button class="btn btn-secondary" id="closeStats">&larr; Back</button>
+                    </div>
+
+                    <div class="stats-overview">
+                        <div class="overview-card">
+                            <span class="overview-value" id="totalSessions">0</span>
+                            <span class="overview-label">Total Sessions</span>
+                        </div>
+                        <div class="overview-card">
+                            <span class="overview-value" id="totalQuestions">0</span>
+                            <span class="overview-label">Questions Answered</span>
+                        </div>
+                        <div class="overview-card">
+                            <span class="overview-value" id="overallAccuracy">0%</span>
+                            <span class="overview-label">Overall Accuracy</span>
+                        </div>
+                        <div class="overview-card">
+                            <span class="overview-value" id="overallAvgTime">0s</span>
+                            <span class="overview-label">Avg Time/Question</span>
+                        </div>
+                    </div>
+
+                    <div class="stats-history">
+                        <h3>Recent Sessions</h3>
+                        <div class="history-list" id="historyList">
+                            <p class="no-data">No sessions yet. Start practicing!</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-danger" id="clearStats">Clear All Data</button>
+                </div>
+            </section>
+
+            <!-- Review Screen -->
+            <section class="screen" id="reviewScreen">
+                <div class="review-container">
+                    <div class="review-header">
+                        <h2>Review Your Answers</h2>
+                        <div class="review-filter">
+                            <button class="filter-btn active" data-filter="wrong">Wrong Only</button>
+                            <button class="filter-btn" data-filter="all">All Questions</button>
+                        </div>
+                    </div>
+
+                    <!-- Weakness Analysis Panel -->
+                    <div class="weakness-panel" id="weaknessPanel">
+                        <h3>Weakness Analysis</h3>
+                        <div class="weakness-insights" id="weaknessInsights">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="review-list" id="reviewList">
+                        <!-- Populated dynamically -->
+                    </div>
+
+                    <div class="review-actions">
+                        <button class="btn btn-secondary" id="backToResults">&larr; Back to Results</button>
+                        <button class="btn btn-primary" id="practiceWrong">Practice Weak Areas</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mental Math Warmup Screen -->
+            <section class="screen" id="warmupScreen">
+                <div class="warmup-container" id="warmupActive">
+                    <div class="warmup-header">
+                        <div class="warmup-stats">
+                            <div class="warmup-stat">
+                                <span class="warmup-stat-value" id="warmupScore">0</span>
+                                <span class="warmup-stat-label">Score</span>
+                            </div>
+                            <div class="warmup-stat streak">
+                                <span class="warmup-stat-value" id="warmupStreak">0</span>
+                                <span class="warmup-stat-label">Streak</span>
+                            </div>
+                            <div class="warmup-stat">
+                                <span class="warmup-stat-value" id="warmupTotal">0</span>
+                                <span class="warmup-stat-label">Questions</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-danger btn-small" id="endWarmup">End Session</button>
+                    </div>
+
+                    <div class="warmup-timer">
+                        <div class="warmup-timer-bar" id="warmupTimerBar"></div>
+                    </div>
+
+                    <div class="warmup-question-area">
+                        <div class="warmup-question" id="warmupQuestion">12 + 8 = ?</div>
+                        <div class="warmup-feedback" id="warmupFeedback"></div>
+                    </div>
+
+                    <div class="warmup-choices" id="warmupChoices">
+                        <!-- Populated dynamically -->
+                    </div>
+                </div>
+
+                <!-- Warmup Results -->
+                <div class="warmup-results" id="warmupResults" style="display: none;">
+                    <h2>Warmup Complete!</h2>
+                    <div class="warmup-final-stats">
+                        <div class="final-stat">
+                            <span class="final-value" id="warmupFinalScore">0</span>
+                            <span class="final-label">Correct</span>
+                        </div>
+                        <div class="final-stat">
+                            <span class="final-value" id="warmupFinalTotal">0</span>
+                            <span class="final-label">Total</span>
+                        </div>
+                        <div class="final-stat">
+                            <span class="final-value" id="warmupFinalAccuracy">0%</span>
+                            <span class="final-label">Accuracy</span>
+                        </div>
+                        <div class="final-stat highlight">
+                            <span class="final-value" id="warmupFinalStreak">0</span>
+                            <span class="final-label">Best Streak</span>
+                        </div>
+                        <div class="final-stat">
+                            <span class="final-value" id="warmupFinalAvgTime">0s</span>
+                            <span class="final-label">Avg Time</span>
+                        </div>
+                    </div>
+                    <div class="warmup-result-actions">
+                        <button class="btn btn-secondary" id="warmupBackHome">&larr; Home</button>
+                        <button class="btn btn-primary" id="warmupAgain">Go Again!</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>EDPT Trainer - Practice for the Air Force Electronic Data Processing Test</p>
+        </footer>
+    </div>
+
+    <script src="js/audio.js"></script>
+    <script src="js/warmup.js"></script>
+    <script src="js/weakness.js"></script>
+    <script src="js/figures.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/session.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
